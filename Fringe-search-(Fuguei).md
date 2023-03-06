@@ -1,10 +1,13 @@
+1. [Sun fringe at 660 MHz](#Sun-fringe)
+2. [Tau A fringe at 460 MHz](#Tau-A-fringe)
+
+
 # Sun fringe 
 
-Observation date: 2022.12.22 09:00 (3 hours)
+* Observation date: 2022.12.22 01:00 UT (3 hours)
+* Site: Fuguei
+* Notes: 4 antennas in a row with a separation of $\sim$ 2 meters from each other
 
-Site: Fuguei
-
-Notes: 4 antennas in a row with a separation of $\sim$ 2 meters from each other
 
 ### **660 MHz**
 
@@ -58,3 +61,61 @@ Notes: 4 antennas in a row with a separation of $\sim$ 2 meters from each other
 ![Sun_coeff_abs_660mhz_bl2-3_nChan128](https://user-images.githubusercontent.com/93367290/223110924-0466c73e-869c-45c8-b29b-41c6fcf4ce63.png)
 ![Sun_phase_660mhz_bl2-3_nChan128](https://user-images.githubusercontent.com/93367290/223110952-3cc0edec-c7b1-467c-9d0c-34e5fb0f156f.png)
 
+
+
+***
+
+# Tau A fringe 
+
+* Observation date: 2023.01.13 11:00 UT (3 hours)
+* Site: Fuguei
+* Notes: 4 antennas in a row with a separation of $\sim$ 2 meters from each other
+
+
+### **460 MHz**
+
+#### baseline 0-1
+![analyze2_460 vish5 bl0-1 all_win sub](https://user-images.githubusercontent.com/93367290/223114883-0f051b34-ef74-4fe6-8695-24104711b5dc.png)
+![TauA_coeff_real_460mhz_bl0-1_CHbin8](https://user-images.githubusercontent.com/93367290/223115168-de3fa3b0-b53f-400d-a5ce-e07edb91655b.png)
+![TauA_coeff_imag_460mhz_bl0-1_CHbin8](https://user-images.githubusercontent.com/93367290/223115191-4900718d-25e6-4070-933f-4c49bdd4d4d5.png)
+![TauA_coeff_abs_460mhz_bl0-1_CHbin8](https://user-images.githubusercontent.com/93367290/223115227-5cb20deb-0ecf-44a5-9570-d64e6336321e.png)
+![TauA_phase_460mhz_bl0-1_CHbin8](https://user-images.githubusercontent.com/93367290/223115250-f74353f3-05dd-470d-a579-306cbec04224.png)
+
+
+#### baseline 0-2
+![analyze2_460 vish5 bl0-2 all_win sub](https://user-images.githubusercontent.com/93367290/223114945-efba9fa1-b4cd-48ff-8937-19d6900fd2d3.png)
+![TauA_coeff_real_460mhz_bl0-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115275-7ea7db08-a888-46b4-98d5-e34d75b486fb.png)
+![TauA_coeff_imag_460mhz_bl0-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115296-d398da41-417a-4fac-954f-cfc5244cf08c.png)
+![TauA_coeff_abs_460mhz_bl0-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115319-10b93286-0d25-4f76-b1fd-be21c4fbc3ad.png)
+![TauA_phase_460mhz_bl0-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115338-e9eb22f3-05d9-40ff-a743-fb1746eaadc8.png)
+
+
+#### baseline 0-3
+![analyze2_460 vish5 bl0-3 all_win sub](https://user-images.githubusercontent.com/93367290/223114979-e8f059b9-186c-4408-8985-1a6e59b1f9d5.png)
+![TauA_coeff_real_460mhz_bl0-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115353-fd9bc567-a6f5-4e38-9580-36284a741176.png)
+![TauA_coeff_imag_460mhz_bl0-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115372-4a176e91-afe0-41e4-ba6c-824641b737a6.png)
+![TauA_coeff_abs_460mhz_bl0-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115386-5e8c6fa9-ad67-438d-88ad-e6f960419926.png)
+![TauA_phase_460mhz_bl0-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115408-ad3fa633-7f6e-4e18-b4e7-11b2c5213ed3.png)
+
+
+#### baseline 1-2
+![analyze2_460 vish5 bl1-2 all_win sub](https://user-images.githubusercontent.com/93367290/223115022-58db35ea-6abe-4933-81f8-6f9d6d1d76dc.png)
+![TauA_coeff_real_460mhz_bl1-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115454-73c1ae12-b60f-4ebb-b742-8aa16e82bf31.png)
+![TauA_coeff_imag_460mhz_bl1-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115474-8f6dbe85-2bc1-4cb1-a567-520dba3dab57.png)
+![TauA_coeff_abs_460mhz_bl1-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115487-dd48e24d-32e6-47fb-90b8-3529c709cbe1.png)
+![TauA_phase_460mhz_bl1-2_CHbin8](https://user-images.githubusercontent.com/93367290/223115505-e518f8a2-6cd2-444f-908b-188f7dbcb3b4.png)
+
+#### baseline 1-3
+![analyze2_460 vish5 bl1-3 all_win sub](https://user-images.githubusercontent.com/93367290/223115057-d16ca6af-71c7-4ece-b0ed-04406ad610c3.png)
+![TauA_coeff_real_460mhz_bl1-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115543-56b901ee-cca5-4275-9c29-61f5e2b29823.png)
+![TauA_coeff_imag_460mhz_bl1-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115554-1476e426-984a-4c86-8ad6-13b9cc9a85ed.png)
+![TauA_coeff_abs_460mhz_bl1-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115602-e3e1a7ec-564a-4385-a375-68eda6fedb8a.png)
+![TauA_phase_460mhz_bl1-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115613-6aa7db19-fa93-4c2c-bca7-66ab093eb5e0.png)
+
+
+#### baseline 2-3
+![analyze2_460 vish5 bl2-3 all_win sub](https://user-images.githubusercontent.com/93367290/223115100-1db49e0e-584c-45b7-a566-0d1ae44ecad5.png)
+![TauA_coeff_real_460mhz_bl2-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115630-4ad16513-c243-4d2d-a160-13555caf6c0b.png)
+![TauA_coeff_imag_460mhz_bl2-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115644-08eb02fb-5376-45f8-bb43-0e7643c9dc6e.png)
+![TauA_coeff_abs_460mhz_bl2-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115658-1c976bed-3b4e-4f9d-a290-a6522c8337d2.png)
+![TauA_phase_460mhz_bl2-3_CHbin8](https://user-images.githubusercontent.com/93367290/223115682-38a51e05-982d-40d8-9879-2217cd595d0f.png)
