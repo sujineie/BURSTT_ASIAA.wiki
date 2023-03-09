@@ -48,9 +48,8 @@
 ![analyze2_460 vish5 bl0-1 2D sub](https://user-images.githubusercontent.com/93367290/223895057-8143275a-a4bf-447e-869c-fc2494e6c449.png)
 
 #### baseline 0-2
-![analyze2_460 vish5 bl0-2 all_win sub](https://user-images.githubusercontent.com/93367290/223895075-c28f9e37-60b5-49b5-aa86-c5d45f84f0
+![analyze2_460 vish5 bl0-2 all_win sub](https://user-images.githubusercontent.com/93367290/223895075-c28f9e37-60b5-49b5-aa86-c5d45f84f0eb.png)
 ![analyze2_460 vish5 bl0-2 2D sub](https://user-images.githubusercontent.com/93367290/223895092-7eeebd6d-87a6-4c62-a767-31d738f1c96f.png)
-eb.png)
 
 #### baseline 0-3
 ![analyze2_460 vish5 bl0-3 all_win sub](https://user-images.githubusercontent.com/93367290/223895112-c0817f9b-ce05-4911-8283-97de209a412e.png)
