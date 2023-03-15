@@ -118,5 +118,5 @@
 &ensp;&ensp;2023-03-08 22:00 UT (06:00 CST+1) (460 MHz)  
 &ensp;&ensp;2023-03-10 22:00 UT (06:00 CST+1) (660 MHz)  
 * Notes:  
-&ensp;* Search for the coarse delay does not give a constant value for both frequencies.
-&ensp;* Fringe searching with an integration time of 60 sec is in process.
+&ensp;* Search for the coarse delay does not give a constant value for both frequencies.  
+&ensp;* Fringe searching with an integration time of 60 sec is in process.  
