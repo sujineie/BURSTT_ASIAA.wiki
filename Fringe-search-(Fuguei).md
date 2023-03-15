@@ -1,6 +1,7 @@
 1. [Sun fringe at 660 MHz](#Sun-fringe)
 2. [Sun fringe at 460 MHz](#Sun-460-MHz)
 3. [Tau A fringe at 460 MHz](#Tau-A-fringe-460)
+4. [Cyg A fringe](#Cyg-A-fringe)
 
 
 # Sun fringe 
@@ -106,3 +107,16 @@
 #### baseline 2-3
 ![analyze2_460 vish5 bl2-3 all_win sub](https://user-images.githubusercontent.com/93367290/223728616-45be608f-4686-4c5c-95ba-64f246eb2752.png)
 ![analyze2_460 vish5 bl2-3 2D sub](https://user-images.githubusercontent.com/93367290/223894993-fcc3b148-0131-4d50-a7da-71887ae23831.png)
+
+
+***
+
+# Cyg A fringe
+
+* Site: Fuguei
+* Observation date:  
+&ensp;&ensp;2023-03-08 22:00 UT (06:00 CST+1) (460 MHz)  
+&ensp;&ensp;2023-03-10 22:00 UT (06:00 CST+1) (660 MHz)  
+* Notes:  
+&ensp;* Search for the coarse delay does not give a constant value for both frequencies.
+&ensp;* Fringe searching with an integration time of 60 sec is in process.
