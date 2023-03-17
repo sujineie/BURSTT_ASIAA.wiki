@@ -1,7 +1,7 @@
 1. [Sun fringe at 660 MHz](#Sun-fringe)
 2. [Sun fringe at 460 MHz](#Sun-460-MHz)
 3. [Tau A fringe at 460 MHz](#Tau-A-fringe-460)
-4. [Cyg A fringe](#Cyg-A-fringe)
+4. [Cyg A fringe at 660 MHz](#Cyg-A-fringe)
 
 
 # Sun fringe 
@@ -119,4 +119,44 @@
 &ensp;&ensp;2023-03-10 22:00 UT (06:00+1 CST) (660 MHz)  
 * Notes:  
 &ensp;* Search for the coarse delay does not give a constant value for both frequencies.  
-&ensp;* Fringe searching with an integration time of 60 sec is in process.  
+&ensp;* Fringe searching with an integration time of 60 sec does not work (Being checked)
+
+### **Cyg A 660 MHz**
+
+
+#### baseline 0-1  
+![analyze2_660 vish5 bl0-1 all_win sub](https://user-images.githubusercontent.com/93367290/225799828-f1d065e2-800f-456f-895b-18c145912b18.png)
+![analyze2_660 vish5 bl0-1 2D sub](https://user-images.githubusercontent.com/93367290/225799853-6de48d08-f8b3-4336-b5eb-0c3a19839b0e.png)
+
+
+
+#### baseline 0-2
+![analyze2_660 vish5 bl0-2 all_win sub](https://user-images.githubusercontent.com/93367290/225799891-f8296754-e623-41b4-a276-435f9208655f.png)
+![analyze2_660 vish5 bl0-2 2D sub](https://user-images.githubusercontent.com/93367290/225799903-13cea225-8cc7-450a-9433-12356fb613e0.png)
+
+
+
+#### baseline 0-3
+![analyze2_660 vish5 bl0-3 all_win sub](https://user-images.githubusercontent.com/93367290/225799919-d749cf62-42d2-47ce-8a66-8156f2cb7893.png)
+![analyze2_660 vish5 bl0-3 2D sub](https://user-images.githubusercontent.com/93367290/225799928-96d19950-86d0-4f74-9e5e-7a170e001358.png)
+
+
+
+#### baseline 1-2
+![analyze2_660 vish5 bl1-2 all_win sub](https://user-images.githubusercontent.com/93367290/225799942-a723eda7-7adb-4d11-96de-b2839041fe22.png)
+![analyze2_660 vish5 bl1-2 2D sub](https://user-images.githubusercontent.com/93367290/225799952-19564ca9-fc89-4e75-97ea-9c6f4570e959.png)
+
+
+
+#### baseline 1-3
+![analyze2_660 vish5 bl1-3 all_win sub](https://user-images.githubusercontent.com/93367290/225799967-6ae8262f-fe39-4601-bd80-bf164c06d9e2.png)
+![analyze2_660 vish5 bl1-3 2D sub](https://user-images.githubusercontent.com/93367290/225799975-eafe7b18-0540-4e89-9cb4-bdb2a902ea66.png)
+
+
+
+#### baseline 2-3
+![analyze2_660 vish5 bl2-3 all_win sub](https://user-images.githubusercontent.com/93367290/225799996-b91cd471-ab71-435b-98ff-16bc4d83a449.png)
+![analyze2_660 vish5 bl2-3 2D sub](https://user-images.githubusercontent.com/93367290/225800001-39a0f55b-eab6-48d2-8078-630265667d92.png)
+
+
+
