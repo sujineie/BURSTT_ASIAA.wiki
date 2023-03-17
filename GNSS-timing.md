@@ -10,7 +10,7 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 ## Setting  
 * Receivers are aligned to E-W: E (GPS 1) -- W (GPS 2)  
 
-!<img src="https://user-images.githubusercontent.com/93367290/225607676-49ce3f07-ba02-417f-beee-5f1ed628aa1b.jpg" width="60%">
+<img src="https://user-images.githubusercontent.com/93367290/225607676-49ce3f07-ba02-417f-beee-5f1ed628aa1b.jpg" width="60%">
 
 ## Basic measurements by GNSS-SDR
 ![dualInp_L1_230310_183551_all_Carrier_Doppler_hz](https://user-images.githubusercontent.com/93367290/225203650-5c5078dc-f75a-4c41-9424-ca7620b9cb31.png)
@@ -26,7 +26,8 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 ### doppler-corrected phase  
 ![dualInp_L1_230310_183551_PRN6_dopplercorrectedphase](https://user-images.githubusercontent.com/93367290/225790423-6a279464-0f95-4f69-9706-0ed4f77f6eff.png)  
 * zoom-in  
-!<img src="https://user-images.githubusercontent.com/93367290/225790841-807cb3bc-301b-4d90-a745-9e3727718ceb.png" width="49%"> <img src="https://user-images.githubusercontent.com/93367290/225790851-b8d8305a-cece-4ca1-9175-4c2fbd51f088.png" width="49%">
+
+<img src="https://user-images.githubusercontent.com/93367290/225790841-807cb3bc-301b-4d90-a745-9e3727718ceb.png" width="49.6%"> <img src="https://user-images.githubusercontent.com/93367290/225790851-b8d8305a-cece-4ca1-9175-4c2fbd51f088.png" width="49.6%">
 
 
 
