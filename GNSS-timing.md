@@ -20,13 +20,29 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 
 ## Comparison between rx1 and rx2
 ### doppler-corrected phase  
-
+#### Satellite #6
 ![dualInp_L1_v2_230310_183551_PRN6_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094914-9ad0e5a0-b472-42fb-9e32-ef9618cfee2b.png)
 
+* zoom-in
+<img src="https://user-images.githubusercontent.com/93367290/226095263-ecf0dd51-ab3c-4029-b74d-08701e1df4a6.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095262-965fcbf9-e102-4bab-9c68-7f4836d61ff3.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095260-396dda18-09aa-477e-8d22-17949d8a32d7.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095258-81375cac-8170-4c47-acf2-d2251970ec90.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095256-c33333fd-2482-4c15-9f67-f78018833ac8.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095255-826d7aa8-cfba-4089-986e-a6cb0cb9749b.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095254-8b7b8ae4-e909-4e5d-861e-07f4e690cc3a.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095252-a18f5752-96b2-423e-8b8c-83494d6a26ab.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095251-9fd86ad8-ad5a-457e-9ea1-f3cccdde6e7a.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095248-b61bee00-2971-4692-98dd-c6138e151c20.png" width="49%">
+
+
+#### Satellite #12
 ![dualInp_L1_v2_230310_183551_PRN11_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094918-a67c0369-8451-4c84-a0ba-3dd0ec60eb07.png)
 
+#### Satellite #19
 ![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094922-de63a47c-d180-4741-a57d-7a5657df2823.png)
 
+#### Satellite #20
 ![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094923-9faa8e88-141d-49e7-bc13-cf154fddf024.png)
 
 
