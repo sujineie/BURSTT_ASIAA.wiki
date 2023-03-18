@@ -13,21 +13,23 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 <img src="https://user-images.githubusercontent.com/93367290/225607676-49ce3f07-ba02-417f-beee-5f1ed628aa1b.jpg" width="60%">
 
 ## Basic measurements by GNSS-SDR
-![dualInp_L1_230310_183551_all_Carrier_Doppler_hz](https://user-images.githubusercontent.com/93367290/225203650-5c5078dc-f75a-4c41-9424-ca7620b9cb31.png)
-![dualInp_L1_230310_183551_all_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/225203655-a7ad1e3c-6c60-4001-aa37-b9c771bce39d.png)
-![dualInp_L1_230310_183551_all_Pseudorange_m](https://user-images.githubusercontent.com/93367290/225780392-c14e8625-6ec8-455a-abb3-7464c1d7ab58.png)
+![dualInp_L1_v2_230310_183551_all_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/226094050-32b4926a-de2e-4ccf-8c20-ea153739c772.png)
+![dualInp_L1_v2_230310_183551_all_Carrier_Doppler_hz](https://user-images.githubusercontent.com/93367290/226094054-123ae709-cfab-48f9-ad30-15b9876f2483.png)
+![dualInp_L1_v2_230310_183551_all_Pseudorange_m](https://user-images.githubusercontent.com/93367290/226094056-8544c2e0-e67b-480f-b23e-a0de87fcf522.png)
+
 
 ## Comparison between rx1 and rx2
-![dualInp_L1_230310_183551_PRN6_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/225786229-54af20a1-0563-4dde-9c47-7eb5b32d54f3.png)
-![dualInp_L1_230310_183551_PRN11_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/225786242-8d75f567-fd11-413d-b379-3c2f5b6ae35c.png)
-![dualInp_L1_230310_183551_PRN19_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/225786248-89078ad1-c600-4188-9008-07ddd0195882.png)
-
-## Difference in carrier phase  
 ### doppler-corrected phase  
-![dualInp_L1_230310_183551_PRN6_dopplercorrectedphase](https://user-images.githubusercontent.com/93367290/225790423-6a279464-0f95-4f69-9706-0ed4f77f6eff.png)  
-* zoom-in  
 
-<img src="https://user-images.githubusercontent.com/93367290/225790841-807cb3bc-301b-4d90-a745-9e3727718ceb.png" width="49.6%"> <img src="https://user-images.githubusercontent.com/93367290/225790851-b8d8305a-cece-4ca1-9175-4c2fbd51f088.png" width="49.6%">
+
+![dualInp_L1_v2_230310_183551_PRN6_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094159-2f403257-8383-482c-96fc-6724cacefb1a.png)
+![dualInp_L1_v2_230310_183551_PRN11_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094162-17439553-8153-441e-b54c-7e638cc7fc8b.png)
+
+![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094163-c0d862ef-957a-4ac7-bc6b-8b15e3a2b9ad.png)
+
+![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094164-74914652-8e39-4bde-b2cd-89e709a9d3b6.png)
+
+
 
 
 
