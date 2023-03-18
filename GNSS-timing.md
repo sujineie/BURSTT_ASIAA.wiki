@@ -21,13 +21,14 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 ## Comparison between rx1 and rx2
 ### doppler-corrected phase  
 
+![dualInp_L1_v2_230310_183551_PRN6_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094914-9ad0e5a0-b472-42fb-9e32-ef9618cfee2b.png)
 
-![dualInp_L1_v2_230310_183551_PRN6_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094159-2f403257-8383-482c-96fc-6724cacefb1a.png)
-![dualInp_L1_v2_230310_183551_PRN11_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094162-17439553-8153-441e-b54c-7e638cc7fc8b.png)
+![dualInp_L1_v2_230310_183551_PRN11_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094918-a67c0369-8451-4c84-a0ba-3dd0ec60eb07.png)
 
-![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094163-c0d862ef-957a-4ac7-bc6b-8b15e3a2b9ad.png)
+![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094922-de63a47c-d180-4741-a57d-7a5657df2823.png)
 
-![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094164-74914652-8e39-4bde-b2cd-89e709a9d3b6.png)
+![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094923-9faa8e88-141d-49e7-bc13-cf154fddf024.png)
+
 
 
 
