@@ -51,6 +51,22 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 #### Satellite #19
 ![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094922-de63a47c-d180-4741-a57d-7a5657df2823.png)
 
+* zoom-in
+<img src="https://user-images.githubusercontent.com/93367290/226095907-a6f65b52-04fa-4950-b2e9-6204f2f84d13.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095908-7a18d323-b361-4583-90c6-bfa84dce4dd6.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095909-69540c61-cadb-4dbd-96e4-db8e42542bdc.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095911-5cd469d7-21fe-4dc7-9f2c-ed8c37a2790d.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095913-ee3b1566-3115-41ec-bba9-3266ccd83035.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095914-ba9711d9-9dfe-4efa-ab61-feefdb38f97b.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095915-54f5391b-01d2-41d0-94fb-872eb845ddc5.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226095916-299e9934-2777-41b3-a129-5dcd64317d99.png" width="49%">
+
+
+
+
+
+
+
 #### Satellite #20
 ![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226094923-9faa8e88-141d-49e7-bc13-cf154fddf024.png)
 
