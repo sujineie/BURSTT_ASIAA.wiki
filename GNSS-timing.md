@@ -41,48 +41,36 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 <img src="" width="49%">
 
 
-* zoom-in (Doppler-corredted)
-
+* zoom-in (Doppler-corrected)
+<img src="https://user-images.githubusercontent.com/93367290/226908627-ef80808a-2d09-43b7-af22-e6a2f6ebd1a2.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226908577-406763c0-e8d7-4b7a-a6fc-7025bf2f20fa.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226908590-8611e540-9cd0-4f5a-aead-352494ea2004.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226908652-d561902a-a6a1-4f5d-a95c-f2950e898eb6.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226908676-cd60c5e2-c1c8-4f59-ba12-05dbba586b3c.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226908697-93e4a29a-2de0-472a-a250-2eeb5dde057b.png" width="49%">
 
 #### Satellite #11
 ![dualInp_L1_230310_183551_PRN11_carrierphase_colored](https://user-images.githubusercontent.com/93367290/226902336-56e879be-a38f-4c7d-8db5-200d87ce1859.png)
 ![dualInp_L1_230310_183551_PRN11_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226902307-91b00302-5458-41a9-99b1-dfaee41e4032.png)
 
 * zoom-in
-
+<img src="https://user-images.githubusercontent.com/93367290/226902408-1ba73d50-b77b-44a9-bfb3-e06fdaf89781.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226902432-069fd464-22b0-4872-86b8-0e12699c7fda.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226902449-b41cb5b8-5999-4548-a261-b4ad9860aaed.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226902463-81db39d4-dcb8-4b4a-b67f-baa4f6e85d1c.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226902471-99666a26-0c19-42b7-8934-7a08632115e0.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226902484-d02c799a-2d1d-49b6-a8ed-0e11102ffce8.png" width="49%">
 
 
 #### Satellite #19
-![dualInp_L1_v2_230310_183551_PRN19_phase_colored](https://user-images.githubusercontent.com/93367290/226238012-9c263e14-3de3-4824-acfd-1eb4fb917e8f.png)
-![dualInp_L1_v2_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226238018-ad18fe34-15f7-4e9c-9bc3-5c4dddee2b1b.png)
-
-
-* zoom-in
-<img src="" width="49%">
-<img src="" width="49%">
-<img src="" width="49%">
-<img src="" width="49%">
-<img src="" width="49%">
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/226902408-1ba73d50-b77b-44a9-bfb3-e06fdaf89781.png)
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/226902432-069fd464-22b0-4872-86b8-0e12699c7fda.png)
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/226902449-b41cb5b8-5999-4548-a261-b4ad9860aaed.png)
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_3_zoomin](https://user-images.githubusercontent.com/93367290/226902463-81db39d4-dcb8-4b4a-b67f-baa4f6e85d1c.png)
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_4_zoomin](https://user-images.githubusercontent.com/93367290/226902471-99666a26-0c19-42b7-8934-7a08632115e0.png)
-![dualInp_L1_230310_183551_PRN11_carrierphase_colored_5_zoomin](https://user-images.githubusercontent.com/93367290/226902484-d02c799a-2d1d-49b6-a8ed-0e11102ffce8.png)
-
-
-
-
+![dualInp_L1_230310_183551_PRN19_carrierphase_colored](https://user-images.githubusercontent.com/93367290/226902944-72b029d1-1645-4468-9d4d-11dd8e53ef42.png)
+![dualInp_L1_230310_183551_PRN19_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226902956-0b44f4bd-4bfc-47c6-8564-8cc6da2dfde2.png)
 
 
 
 #### Satellite #20
-![dualInp_L1_v2_230310_183551_PRN20_phase_colored](https://user-images.githubusercontent.com/93367290/226238030-b3022fd7-a2af-4102-b32e-499ebab71dc1.png)
-![dualInp_L1_v2_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226238038-3f518b68-8490-42b7-8e2c-59379c6afb13.png)
-
-
-
-
+![dualInp_L1_230310_183551_PRN20_carrierphase_colored](https://user-images.githubusercontent.com/93367290/226903134-800e22f5-9567-4343-97a1-9e3398ac8463.png)
+![dualInp_L1_230310_183551_PRN20_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/226903154-7d71c95d-723e-4abf-8461-447ea78db28d.png)
 
 
 
