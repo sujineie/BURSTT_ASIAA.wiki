@@ -42,12 +42,19 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 
 
 * zoom-in (Doppler-corrected)
-<img src="https://user-images.githubusercontent.com/93367290/226908627-ef80808a-2d09-43b7-af22-e6a2f6ebd1a2.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/226908577-406763c0-e8d7-4b7a-a6fc-7025bf2f20fa.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/226908590-8611e540-9cd0-4f5a-aead-352494ea2004.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/226908652-d561902a-a6a1-4f5d-a95c-f2950e898eb6.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/226908676-cd60c5e2-c1c8-4f59-ba12-05dbba586b3c.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/226908697-93e4a29a-2de0-472a-a250-2eeb5dde057b.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909013-c05f291d-8aa9-48ea-a006-61d713946261.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909021-78523f88-65ff-4daa-9d88-e8ddec68062f.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909032-15b8900d-a2e2-4929-a09c-d9e953219faa.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909044-0552bb14-67e5-4634-831f-f38c4e3f0856.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909056-2a61040f-b5b9-4170-a1d5-eddf62dd8006.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909073-c5e23a7c-e69c-4583-bf21-dc40e833bb10.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909084-86f559b3-e959-48bc-a085-1cc6b818df50.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909098-f367e445-f4a2-43da-b829-a37b9bb52c5c.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909113-43b5e922-3873-4967-9e47-e10bab70d222.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909118-3a03a249-052d-4d25-a3ef-a5b64c7eaaab.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/226909387-51f86d48-af6b-4416-9d29-89836ed2fc6d.png" width="49%">
+
+
 
 #### Satellite #11
 ![dualInp_L1_230310_183551_PRN11_carrierphase_colored](https://user-images.githubusercontent.com/93367290/226902336-56e879be-a38f-4c7d-8db5-200d87ce1859.png)
