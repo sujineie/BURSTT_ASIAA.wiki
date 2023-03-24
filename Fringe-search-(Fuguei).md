@@ -294,4 +294,49 @@
 ![analyze2_660 vish5 bl2-3 2D sub](https://user-images.githubusercontent.com/93367290/227196840-b5268908-aaf6-4fcd-972b-8bf9f0f56a40.png)
 </details>
 
+#### Noise reduction for visibility using SVD  
+* Nmodes = 1, 2, 3
+
+<details> <summary> baseline 0-1 </summary>
+
+![analyze2_660 vish5 bl0-1 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227466761-767d8d90-2697-468d-baf7-f3cef992b690.png)
+![analyze2_660 vish5 bl0-1 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227466773-e6dbd46d-58d3-4eb8-bb9d-1db24f390a2f.png)
+![analyze2_660 vish5 bl0-1 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227466776-4a4def02-ea61-401c-8cf6-9068a2377293.png)
+</details>
+
+<details> <summary> baseline 0-2 </summary>
+
+![analyze2_660 vish5 bl0-2 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227466799-f377affd-be2b-4dd5-b5eb-c200d39043cd.png)
+![analyze2_660 vish5 bl0-2 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227466806-429a7332-67d1-4f89-a62f-153d78f3cf40.png)
+![analyze2_660 vish5 bl0-2 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227466810-dfc4b1e9-642d-47ec-9a5b-e71264c37cdc.png)
+</details>
+
+<details> <summary> baseline 0-3 </summary>
+
+![analyze2_660 vish5 bl0-3 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227466845-09589fb3-a276-42e2-a621-2475bbe54f72.png)
+![analyze2_660 vish5 bl0-3 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227466853-2af5f7c4-29d5-4623-a610-8b05269cbb24.png)
+![analyze2_660 vish5 bl0-3 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227466856-f60b9df4-37a6-4340-bacf-f515f0cc125c.png)
+</details>
+
+<details> <summary> baseline 1-2 </summary>
+
+![analyze2_660 vish5 bl1-2 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227466892-680fbdbf-68ca-44fd-8b5a-b42f8d9aea30.png)
+![analyze2_660 vish5 bl1-2 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227466903-ec328c8b-0e84-471e-a734-dadc49e43ae6.png)
+![analyze2_660 vish5 bl1-2 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227466906-90123c8b-ac45-4c56-9ae7-240246a1d488.png)
+</details>
+
+<details> <summary> baseline 1-3 </summary>
+
+![analyze2_660 vish5 bl1-3 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227466949-45fa99ce-7d89-4460-8e98-717e33e36e12.png)
+![analyze2_660 vish5 bl1-3 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227466958-3b520270-e213-4fe9-877e-2dd107e9402b.png)
+![analyze2_660 vish5 bl1-3 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227466964-d7a1c974-0ea1-4732-9c9f-06464dca91bc.png)
+</details>
+
+<details> <summary> baseline 2-3 </summary>
+
+![analyze2_660 vish5 bl2-3 svd nmodes1 sub](https://user-images.githubusercontent.com/93367290/227467038-e8a8e9cb-6a41-421a-999f-19a4289a9f7d.png)
+![analyze2_660 vish5 bl2-3 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227467046-6d3f4247-b98c-42d0-a02d-0d9a4e8cceeb.png)
+![analyze2_660 vish5 bl2-3 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227467047-288a8ec3-b63e-4348-9598-8b417b6603a0.png)
+</details>
+
 [Back to top](#list)
