@@ -255,6 +255,11 @@
 &ensp;* Search for the coarse delay does not give a constant value for both frequencies.  
 &ensp;* Fringe searching with an integration time of 60 sec does not work (Being checked)
 
+<br/>
+
+* It turned out that the reference clock is unlocked, so the previous results were commented out.
+
+<!---
 
 ### **Cyg A 660 MHz**
 
@@ -338,5 +343,8 @@
 ![analyze2_660 vish5 bl2-3 svd nmodes2 sub](https://user-images.githubusercontent.com/93367290/227467046-6d3f4247-b98c-42d0-a02d-0d9a4e8cceeb.png)
 ![analyze2_660 vish5 bl2-3 svd nmodes3 sub](https://user-images.githubusercontent.com/93367290/227467047-288a8ec3-b63e-4348-9598-8b417b6603a0.png)
 </details>
+
+--->
+<br\>
 
 [Back to top](#list)
