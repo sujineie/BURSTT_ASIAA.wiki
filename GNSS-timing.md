@@ -65,6 +65,8 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 
 </details>
 
+<br/>
+
 [Back to top](#Test-with-dual-inputs) 
 
 <br/>
@@ -85,6 +87,8 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 <img src="https://user-images.githubusercontent.com/93367290/226902484-d02c799a-2d1d-49b6-a8ed-0e11102ffce8.png" width="49%">
 
 </details>
+
+<br/>
 
 [Back to top](#Test-with-dual-inputs) 
 
