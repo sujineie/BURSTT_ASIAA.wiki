@@ -1,6 +1,7 @@
 # List
-1. [Dual inputs (Single frequency)](#Dual-inputs-(Single-frequency))
-2. [Two bladeRF (Single frequency)](#Two-bladeRF-(Single-frequency))
+1. [Dual inputs (Single frequency)](#Dual-inputs-Single-frequency)
+2. [Two bladeRF (Single frequency)](#Two-bladeRF-Single-frequency)
+
 
 ***
 
@@ -119,13 +120,26 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 
 [Back to top](#List)
 
+<br/>
+
+
+## Deviations of carrier phase differences
+<img src="https://user-images.githubusercontent.com/93367290/230818960-1c98c8d8-e326-4f52-bc6f-a38f585e683a.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/230818962-0728af70-5d25-4907-b17b-b396e9988f34.png" width="49%">
+
+
 ***
+
+
+
+
+
 # Two bladeRF (Single frequency)
 
 Two antennas are connected to different bladeRF  
 &ensp;* GPS 1 is connected to dev6 (both rx1 and rx2 were tested.)  
 &ensp;* GPS 2 is connected to dev13 (both rx1 and rx2 were tested.)  
-Antenna settings are the same with [Setting for dual inputs](#Setting) 
+Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 ## Observables measured by GNSS-SDR   
 ![twobladeRF_L1_230405_103433_all_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/230806194-9745e476-105a-4c11-bf0b-a9fa496bc3c0.png)
@@ -286,6 +300,18 @@ Antenna settings are the same with [Setting for dual inputs](#Setting)
 
 <br/>
 
+## Deviations of carrier phase differences
+
+<img src="https://user-images.githubusercontent.com/93367290/230819534-558887d6-6bc3-498a-88f0-a7676b389694.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/230819562-25e7bdc6-1260-4359-b991-5c151f8d8c44.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/230819563-9071eaf2-15fc-44d1-9954-35249480ede7.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/230819565-1bb53cbd-3803-4027-8e62-2e88337c95d6.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/230819568-a052d604-ba58-4088-95d5-18b56d847aba.png" width="49%">
+
+
+[Back to top](#List) 
+
+<br/>
 ***
 
 # References  
