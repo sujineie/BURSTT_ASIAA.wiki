@@ -306,7 +306,11 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 <img src="https://user-images.githubusercontent.com/93367290/231324817-1ca0b54c-b383-429b-862e-a312e2d9a5ef.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231324818-7841348b-0bcb-4e15-90c1-620a15317ae3.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231324819-27a14b16-ef9b-4b57-b504-450d6d619db9.png" width="49%">
+
 <br/>
+
+[Back to top](#List) 
+
 
 ## Carrier phases recorded in RINEX files  
 Once the navigation solution is obtained, RINEX (Receiver Independent Exchange Format; a data format for raw satellite navigation system data) file can be saved.  
@@ -319,10 +323,11 @@ The RINEX file includes
 <img src="https://user-images.githubusercontent.com/93367290/231129613-c0b33bb3-c18f-4b88-86cf-23c97a7b4c46.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231361414-065e7037-bdde-4c13-ac56-f30527960693.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231361436-a53c16ab-2c04-4af4-b145-b17e2646509c.png" width="49%">  
-* cycle &rarr; second  
-<img src="https://user-images.githubusercontent.com/93367290/231361593-b0c81a11-ce9c-4d6d-b022-9c8956532f3e.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/231361599-b0d7fbd1-7fc1-42f5-9c57-ba529bcc0557.png" width="49%">
 
+* cycle &rarr; second  
+
+![RINEX_compare_carrierphase_time_230405_103433_all](https://user-images.githubusercontent.com/93367290/231363150-53e485d8-e0a6-4b92-8685-b585bb988942.png)
+![RINEX_compare_dopplercorrectedphase_time_230405_103433_all](https://user-images.githubusercontent.com/93367290/231363155-999b3dd4-df68-4d6d-892b-c383b09e28ee.png)
 
 <br/>
 
