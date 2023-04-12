@@ -318,7 +318,10 @@ The RINEX file includes
 <img src="https://user-images.githubusercontent.com/93367290/231129602-13b08339-9530-406f-9c56-9afc80436f22.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129613-c0b33bb3-c18f-4b88-86cf-23c97a7b4c46.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231361414-065e7037-bdde-4c13-ac56-f30527960693.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/231361436-a53c16ab-2c04-4af4-b145-b17e2646509c.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231361436-a53c16ab-2c04-4af4-b145-b17e2646509c.png" width="49%">  
+* cycle &rarr; second  
+<img src="https://user-images.githubusercontent.com/93367290/231361593-b0c81a11-ce9c-4d6d-b022-9c8956532f3e.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231361599-b0d7fbd1-7fc1-42f5-9c57-ba529bcc0557.png" width="49%">
 
 
 <br/>
