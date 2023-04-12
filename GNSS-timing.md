@@ -148,86 +148,64 @@ Two antennas are connected to different bladeRF
 Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 ## Observables measured by GNSS-SDR   
-![twobladeRF_L1_230405_103433_all_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/230806194-9745e476-105a-4c11-bf0b-a9fa496bc3c0.png)
-![twobladeRF_L1_230405_103433_all_Carrier_Doppler_hz](https://user-images.githubusercontent.com/93367290/230806197-ed339031-e065-460c-925b-14b7cbdeb75f.png)
-![twobladeRF_L1_230405_103433_all_Pseudorange_m](https://user-images.githubusercontent.com/93367290/230806201-3fa02817-c87e-4f05-b538-fcd56d91e09e.png)
+![twobladeRF_L1_230405_103433_v2_all_Carrier_phase_cycles](https://user-images.githubusercontent.com/93367290/231324091-b5f9601d-c820-4853-8433-f102f2fdd4cb.png)
+![twobladeRF_L1_230405_103433_v2_all_Carrier_Doppler_hz](https://user-images.githubusercontent.com/93367290/231324100-98ea8a3f-fa31-44ca-8725-0ec45a1656e3.png)
+![twobladeRF_L1_230405_103433_v2_all_Pseudorange_m](https://user-images.githubusercontent.com/93367290/231324107-430b3a75-f0c5-4ad8-bbe9-3c325da55339.png)
 
 <br/>
 
 ## Comparison of carrier phases between two bladeRF
 
 #### Satellite #4  
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806245-397e5399-36c7-4d52-9ab6-ddfd81be3390.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored](https://user-images.githubusercontent.com/93367290/231324164-a0b415d0-5dcf-4ac6-b0ff-5370a63a7e0c.png)
+
 
 * doppler-corrected carrier phase $=$ (carrier phase) $+$ cumulative sum(doppler shift) $\times \ dt$
 
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230817318-708d693e-4dab-4b14-ba06-ded1320aa0d3.png)
-
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/231324230-85a3f6ea-994f-4d34-a5d7-933a8b2423b4.png)
 
 
 <details> <summary> zoom-in (Carrier phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817018-e1d461ee-0dc2-432a-8e7f-60b3f63bab72.png)
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230817021-fa2d7cfb-6eb1-4385-a695-1a31c5e65bf0.png)
-<img src="https://user-images.githubusercontent.com/93367290/230817024-f1e02c5a-86f5-4ff2-885e-5ff39e336607.png" width="49%">
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_3_zoomin](https://user-images.githubusercontent.com/93367290/230817026-3ae18fc3-8797-44ee-b0f8-80057a7e10cf.png)
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_4_zoomin](https://user-images.githubusercontent.com/93367290/230817027-f0928ca7-3a85-4c47-92ef-4ec97da0324e.png)
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_5_zoomin](https://user-images.githubusercontent.com/93367290/230817029-504f9b06-69aa-4d87-b415-4b9e462e7ecf.png)
-![twobladeRF_L1_230405_103433_PRN4_carrierphase_colored_6_zoomin](https://user-images.githubusercontent.com/93367290/230817031-ced8171d-25d5-492a-8f80-26aa913db46a.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324289-ab4ea95b-4579-4bbd-8b6b-b33b9144ba17.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/231324292-f737715f-4d1d-49b4-8917-8fc7a660dda9.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/231324293-1f5cc219-4853-40ed-b55d-457ba9cf31b3.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored_3_zoomin](https://user-images.githubusercontent.com/93367290/231324295-fd861108-37f6-4d5b-ac8b-7e009010c812.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_carrierphase_colored_4_zoomin](https://user-images.githubusercontent.com/93367290/231324298-c34227a8-ff70-44b3-8108-e85f0d47ad9d.png)
 <img src="" width="49%">
 
 </details>
 
 <details> <summary> zoom-in (Doppler-corrected phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817355-09c153ed-2310-4b07-b54b-f7ebaeb8520a.png)
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230817358-6d61be41-5feb-407a-a02e-fe7efdeb50cd.png)
-<img src="https://user-images.githubusercontent.com/93367290/230817360-3f4869fd-df2c-466e-9373-3c8e5e088b57.png" width="49%">
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_3_zoomin](https://user-images.githubusercontent.com/93367290/230817362-51d59471-27e9-4f06-b7c3-3f476103603f.png)
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_4_zoomin](https://user-images.githubusercontent.com/93367290/230817364-34018820-3ea9-4bf0-89c2-a01145933904.png)
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_5_zoomin](https://user-images.githubusercontent.com/93367290/230817367-6fa4d389-f112-4f33-9ae4-9200fd757058.png)
-![twobladeRF_L1_230405_103433_PRN4_dopplercorrectedphase_colored_6_zoomin](https://user-images.githubusercontent.com/93367290/230817369-ef1fa432-9726-4f87-ba12-8c866e3ca32d.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324428-697b4987-d51c-4a64-8356-fc071556145c.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/231324432-de7983a1-066d-4d82-bec8-1b9ad91d28a2.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/231324434-9dca7b0d-b3aa-409f-82fc-ae7c7031ee6a.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored_3_zoomin](https://user-images.githubusercontent.com/93367290/231324436-0650146a-4355-4283-963a-9c8268282eee.png)
+![twobladeRF_L1_230405_103433_v2_PRN4_dopplercorrectedphase_colored_4_zoomin](https://user-images.githubusercontent.com/93367290/231324437-1f45981e-08fe-4880-b674-3ed23adf8c1c.png)
 
-</details>
-
-<br/>
-
-#### Satellite #7  
-![twobladeRF_L1_230405_103433_PRN7_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806638-c35de094-649a-497c-86df-019237cd4f77.png)
-![twobladeRF_L1_230405_103433_PRN7_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230817406-9a799d8b-0b7e-4f86-aa2b-ffedaba89d04.png)
-
-
-<details> <summary> zoom-in (Carrier phase) </summary>
-
-![twobladeRF_L1_230405_103433_PRN7_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817642-a774e995-85bb-44e3-a795-a68aadca87ab.png)
-
-</details>
-
-<details> <summary> zoom-in (Doppler-corrected phase) </summary>
-
-![twobladeRF_L1_230405_103433_PRN7_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817415-ededd4c6-69e7-4a19-895c-ee8088ab9868.png)
-<img src="" width="49%">
 
 </details>
 
 <br/>
 
 #### Satellite #8  
+![twobladeRF_L1_230405_103433_v2_PRN8_carrierphase_colored](https://user-images.githubusercontent.com/93367290/231324484-0eb2f18d-d938-4e69-97da-0d3db7743df5.png)
+![twobladeRF_L1_230405_103433_v2_PRN8_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/231324495-ee62cb55-73b6-416b-bd97-f27c03d3bece.png)
 
-![twobladeRF_L1_230405_103433_PRN8_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806703-b505d4ad-1bc4-4cde-a95f-c8c9d877b4a3.png)
-![twobladeRF_L1_230405_103433_PRN8_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230817447-7a394e7f-536f-4e1e-a894-62dcce103e4e.png)
 
 
 <details> <summary> zoom-in (Carrier phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN8_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817680-bda190ce-22a7-4a5f-8fb4-37532a1b8ab6.png)
+![twobladeRF_L1_230405_103433_v2_PRN8_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324506-f9111a43-9a05-4e7a-9626-17880dbbe827.png)
 
 
 </details>
 
 <details> <summary> zoom-in (Doppler-corrected phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN8_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817464-8bf9320d-bc85-4d6b-8c7f-ea6c7bcaf23b.png)
+![twobladeRF_L1_230405_103433_v2_PRN8_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324516-b150dcce-63d0-4601-b2f0-bdb25d962f6c.png)
+
 <img src="" width="49%">
 
 </details>
@@ -236,22 +214,25 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 #### Satellite #9  
 
-![twobladeRF_L1_230405_103433_PRN9_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806778-8e7463a6-9eb7-43b2-bbe6-538fff5091ed.png)
-![twobladeRF_L1_230405_103433_PRN9_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230817493-8f8a8bf5-609b-4924-bdf1-705456c65405.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_carrierphase_colored](https://user-images.githubusercontent.com/93367290/231324598-170274de-eb94-47bd-b64e-4cd788520a24.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/231324611-432d80f1-b77e-40a7-b0ab-3b5cf157b149.png)
+
 
 <details> <summary> zoom-in (Carrier phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN9_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817783-3bfc7438-4aae-4560-b089-20f83db73662.png)
-![twobladeRF_L1_230405_103433_PRN9_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230817786-41db1b64-c9d0-40bf-a7fd-7ea56253c43c.png)
-![twobladeRF_L1_230405_103433_PRN9_carrierphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/230817790-f3746190-e4f9-4de3-9833-9b8528338f65.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324628-d173d92d-3f8b-44d0-9057-b7d5db09a223.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/231324632-f0a04a8d-feb6-4176-a6dd-0dc2ea46ea89.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_carrierphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/231324633-627979f5-5f78-42ac-b7d6-e62637ad6255.png)
+
 
 </details>
 
 <details> <summary> zoom-in (Doppler-corrected phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN9_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230817823-ced42145-6e71-4b59-aa42-a22a6b0823cb.png)
-![twobladeRF_L1_230405_103433_PRN9_dopplercorrectedphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230817828-370d1b5e-90ef-4c3d-9100-9e8cd106e32d.png)
-![twobladeRF_L1_230405_103433_PRN9_dopplercorrectedphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/230817830-b788e8a4-4226-4403-9c6e-5cb48b109581.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324650-50455466-e1c3-457d-82b2-b297417324cb.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_dopplercorrectedphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/231324654-26caa11f-03b8-4345-b489-24863a8a4f58.png)
+![twobladeRF_L1_230405_103433_v2_PRN9_dopplercorrectedphase_colored_2_zoomin](https://user-images.githubusercontent.com/93367290/231324657-ebc588c7-f93c-4b72-8590-3687e563e146.png)
+
 
 <img src="" width="49%">
 
@@ -261,22 +242,22 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 #### Satellite #21  
 
-![twobladeRF_L1_230405_103433_PRN21_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806854-42ba0bcb-fb66-4ed5-a177-db18b0b29a10.png)
-![twobladeRF_L1_230405_103433_PRN21_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230817851-a387012e-7fba-4ee8-b8de-7446f81ea2fe.png)
+![twobladeRF_L1_230405_103433_v2_PRN21_carrierphase_colored](https://user-images.githubusercontent.com/93367290/231324677-555235bb-1d0d-4168-96fd-3e3949412595.png)
+![twobladeRF_L1_230405_103433_v2_PRN21_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/231324678-f328780b-1702-4601-a5b2-c8a378ff02d0.png)
+
 
 
 <details> <summary> zoom-in (Carrier phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN21_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230818195-de941fc5-257c-4d3a-9bcd-8643db69f9fb.png)
-![twobladeRF_L1_230405_103433_PRN21_carrierphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230818201-5443fc8a-53fe-4df8-8c3e-5642bdea7c8a.png)
+![twobladeRF_L1_230405_103433_v2_PRN21_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324684-fa373319-6b47-4771-a522-ac18c77519a0.png)
+
 
 
 </details>
 
 <details> <summary> zoom-in (Doppler-corrected phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN21_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230818216-c76219cf-3a73-4cda-b8cc-1b64dc6cb773.png)
-![twobladeRF_L1_230405_103433_PRN21_dopplercorrectedphase_colored_1_zoomin](https://user-images.githubusercontent.com/93367290/230818219-59d46a4f-3e84-42f8-a38c-c43b8fa31c41.png)
+![twobladeRF_L1_230405_103433_v2_PRN21_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324692-e82474dd-11b8-45ad-9175-a8f85f0082a7.png)
 
 </details>
 
@@ -284,13 +265,15 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 #### Satellite #27  
 
-![twobladeRF_L1_230405_103433_PRN27_carrierphase_colored](https://user-images.githubusercontent.com/93367290/230806916-f1582e0b-ad41-4c1f-8d8c-0405cf289c6a.png)
-![twobladeRF_L1_230405_103433_PRN27_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/230818254-a2aec168-1102-45a9-a7ef-5d609f180a66.png)
+![twobladeRF_L1_230405_103433_v2_PRN27_carrierphase_colored](https://user-images.githubusercontent.com/93367290/231324719-62546410-1096-4f45-9365-87463886fbb4.png)
+![twobladeRF_L1_230405_103433_v2_PRN27_dopplercorrectedphase_colored](https://user-images.githubusercontent.com/93367290/231324723-c077c73b-ceee-4a7a-8330-45afe77b7c2b.png)
+
 
 
 <details> <summary> zoom-in (Carrier phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN27_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230818280-cf47583b-2ab5-4d96-932b-cb1cdb0864b8.png)
+![twobladeRF_L1_230405_103433_v2_PRN27_carrierphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324734-8249d7e8-90a0-4bbe-aee5-8e5505e4473a.png)
+
 
 <img src="" width="49%">
 
@@ -298,7 +281,8 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 <details> <summary> zoom-in (Doppler-corrected phase) </summary>
 
-![twobladeRF_L1_230405_103433_PRN27_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/230818286-dafcb32b-27cd-47ed-bc0f-248a5105e6c8.png)
+
+![twobladeRF_L1_230405_103433_v2_PRN27_dopplercorrectedphase_colored_0_zoomin](https://user-images.githubusercontent.com/93367290/231324745-74ce9ebd-1294-4260-a8d1-27bfb2e53eb2.png)
 
 </details>
 
@@ -308,18 +292,18 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 
 ## Deviations of carrier phase differences
 
-<img src="https://user-images.githubusercontent.com/93367290/230819534-558887d6-6bc3-498a-88f0-a7676b389694.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/230819562-25e7bdc6-1260-4359-b991-5c151f8d8c44.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/230819563-9071eaf2-15fc-44d1-9954-35249480ede7.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/230819565-1bb53cbd-3803-4027-8e62-2e88337c95d6.png" width="49%">
-<img src="https://user-images.githubusercontent.com/93367290/230819568-a052d604-ba58-4088-95d5-18b56d847aba.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231324808-5d8737a6-158c-4470-a3cb-95d670e431cd.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231324814-4a403461-e9c0-48d5-8c2d-5dd930d4f2d5.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231324817-1ca0b54c-b383-429b-862e-a312e2d9a5ef.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231324818-7841348b-0bcb-4e15-90c1-620a15317ae3.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231324819-27a14b16-ef9b-4b57-b504-450d6d619db9.png" width="49%">
+
 
 ## Carrier phases recorded in RINEX files  
 <img src="https://user-images.githubusercontent.com/93367290/231129602-13b08339-9530-406f-9c56-9afc80436f22.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129613-c0b33bb3-c18f-4b88-86cf-23c97a7b4c46.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231131450-28c59486-912f-4ba7-ace4-68f36a91b203.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129643-6981b7c4-534e-4226-b228-ddfe8ceb9d03.png" width="49%">
-
 
 
 [Back to top](#List) 
