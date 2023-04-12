@@ -319,16 +319,20 @@ The RINEX file includes
 <img src="https://user-images.githubusercontent.com/93367290/231129613-c0b33bb3-c18f-4b88-86cf-23c97a7b4c46.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231131450-28c59486-912f-4ba7-ace4-68f36a91b203.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129643-6981b7c4-534e-4226-b228-ddfe8ceb9d03.png" width="49%">
+
 <br/>
 
 [Back to top](#List) 
 
-<br/>
 ***
 
 # References  
 * GNSS-SDR: https://gnss-sdr.org/docs/  
 * Live Map of Satellite Positions: https://in-the-sky.org/satmap_radar.php  
 * NAVSTAR GPS: https://www.n2yo.com/satellites/?c=20  
+* RINEX ver.2: https://files.igs.org/pub/data/format/rinex211.txt  
+* RINEX ver.3: https://files.igs.org/pub/data/format/rinex303.pdf  
 
-[Back to top](# List)
+<br/>
+
+[Back to top](#List)
