@@ -2,7 +2,6 @@
 1. [Dual inputs (Single frequency)](#Dual-inputs-Single-frequency)
 2. [Two bladeRF (Single frequency)](#Two-bladeRF-Single-frequency)
 
-
 ***
 
 # Dual inputs (Single frequency)  
@@ -126,15 +125,25 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 ## Deviations of carrier phase differences
 <img src="https://user-images.githubusercontent.com/93367290/230818960-1c98c8d8-e326-4f52-bc6f-a38f585e683a.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/230818962-0728af70-5d25-4907-b17b-b396e9988f34.png" width="49%">
-
+<br/>
 
 ## Carrier phases recorded in RINEX files  
+Once the navigation solution is obtained, RINEX (Receiver Independent Exchange Format; a data format for raw satellite navigation system data) file can be saved.  
+The RINEX file includes 
+- time  $\textcolor{cyan}{\textsf{(Need to check what the 'time' indicates.)}}$
+- satellite IDs  
+- pseudo-range [meter], carrier phase [cycle], Doppler frequency [Hz], and signal strength of each satellite.
+
+
 <img src="https://user-images.githubusercontent.com/93367290/231129160-5bd7955b-5ce7-416c-b856-73833b648c6c.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129431-425541c5-129c-47eb-802e-8be8c9e9f5f4.png" width="49%">  
 
 <img src="https://user-images.githubusercontent.com/93367290/231129237-15830e40-2e67-4a46-97d5-2151a0e0121b.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129248-b1d63404-00cd-4807-9f5c-df3ffa166590.png" width="49%">
+<br/>
 
+
+[Back to top](#List) 
 
 ***
 
@@ -297,14 +306,20 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 <img src="https://user-images.githubusercontent.com/93367290/231324817-1ca0b54c-b383-429b-862e-a312e2d9a5ef.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231324818-7841348b-0bcb-4e15-90c1-620a15317ae3.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231324819-27a14b16-ef9b-4b57-b504-450d6d619db9.png" width="49%">
-
+<br/>
 
 ## Carrier phases recorded in RINEX files  
+Once the navigation solution is obtained, RINEX (Receiver Independent Exchange Format; a data format for raw satellite navigation system data) file can be saved.  
+The RINEX file includes 
+- time  $\textcolor{cyan}{\textsf{(Need to check what the 'time' indicates.)}}$
+- satellite IDs  
+- pseudo-range [meter], carrier phase [cycle], Doppler frequency [Hz], and signal strength of each satellite.
+
 <img src="https://user-images.githubusercontent.com/93367290/231129602-13b08339-9530-406f-9c56-9afc80436f22.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129613-c0b33bb3-c18f-4b88-86cf-23c97a7b4c46.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231131450-28c59486-912f-4ba7-ace4-68f36a91b203.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129643-6981b7c4-534e-4226-b228-ddfe8ceb9d03.png" width="49%">
-
+<br/>
 
 [Back to top](#List) 
 
