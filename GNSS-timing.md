@@ -140,6 +140,20 @@ The RINEX file includes
 
 <img src="https://user-images.githubusercontent.com/93367290/231129237-15830e40-2e67-4a46-97d5-2151a0e0121b.png" width="49%">
 <img src="https://user-images.githubusercontent.com/93367290/231129248-b1d63404-00cd-4807-9f5c-df3ffa166590.png" width="49%">
+
+* cycle &rarr; second  
+
+<img src="https://user-images.githubusercontent.com/93367290/231917963-3afb60cb-864c-4a02-a297-a54e6ed8999b.png" width="49%">
+<img src="https://user-images.githubusercontent.com/93367290/231917965-67e3942b-e6dd-4ddc-9f12-fac32570f413.png" width="49%">
+
+|     | Difference in Carrier phase | Difference in Doppler-corrected carrier phase |
+|:-----:|:-----------------------------:|:-----------------------------------------------:|
+|     | mean (deviation)            | mean  (deviation)                                          |
+| G19 | -149.56 ns (110.76)         | 112.51 $u\rm s$ (0.11)                         |
+| G06 | -150.76 ns (110.76)          | 11.90 $u\rm s$ (0.11)                           |
+| G11 | -128.97 ns (110.76)          | 113.52 $u\rm s$ (0.11)                          
+
+
 <br/>
 
 
@@ -327,7 +341,15 @@ The RINEX file includes
 * cycle &rarr; second  
 
 ![RINEX_compare_carrierphase_time_230405_103433_all](https://user-images.githubusercontent.com/93367290/231363150-53e485d8-e0a6-4b92-8685-b585bb988942.png)
-![RINEX_compare_dopplercorrectedphase_time_230405_103433_all](https://user-images.githubusercontent.com/93367290/231363155-999b3dd4-df68-4d6d-892b-c383b09e28ee.png)
+![RINEX_compare_dopplercorrectedphase_time_230405_103433_all](https://user-images.githubusercontent.com/93367290/231917912-79c8de04-fb9a-4c45-8abb-209b759c0c73.png)
+
+|     | Difference in Carrier phase | Difference in Doppler-corrected carrier phase |
+|:-----:|:-----------------------------:|:-----------------------------------------------:|
+|     | mean (deviation)            | mean  (deviation)                                          |
+| G04 | -3.57 ns (184.75)           |                                               |
+| G08 | -31.55 ns (126.84)          |                                               |
+| G09 | -98.49 ns (138.45)          |                                               |
+| G27 | 8.88 ns (71.76)             |                                               |
 
 <br/>
 
