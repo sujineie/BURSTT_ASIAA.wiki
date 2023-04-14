@@ -130,7 +130,7 @@ From previous observations, dev13 signals are generally weaker (or unstable) tha
 ## Carrier phases recorded in RINEX files  
 Once the navigation solution is obtained, RINEX (Receiver Independent Exchange Format; a data format for raw satellite navigation system data) file can be saved.  
 The RINEX file includes 
-- time  $\textcolor{cyan}{\textsf{(Need to check what the 'time' indicates.)}}$
+- time (the receiver time of the received signals)  <!-- $\textcolor{cyan}{\textsf{(Need to check what the 'time' indicates.)}}$ -->  
 - satellite IDs  
 - pseudo-range [meter], carrier phase [cycle], Doppler frequency [Hz], and signal strength of each satellite.
 
@@ -329,7 +329,7 @@ Antenna settings are the same as [Setting for dual inputs](#Setting).
 ## Carrier phases recorded in RINEX files  
 Once the navigation solution is obtained, RINEX (Receiver Independent Exchange Format; a data format for raw satellite navigation system data) file can be saved.  
 The RINEX file includes 
-- time  $\textcolor{cyan}{\textsf{(Need to check what the 'time' indicates.)}}$
+- time (the receiver time of the received signals)  
 - satellite IDs  
 - pseudo-range [meter], carrier phase [cycle], Doppler frequency [Hz], and signal strength of each satellite.
 
