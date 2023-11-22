@@ -1,7 +1,6 @@
 # Contents
 1. [Sun imaging](#Sun-on-2023-June-20)
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
-3. Wide-band imaging -- ongoing
 
 ***
 
@@ -11,16 +10,18 @@
 &ensp; * Sun transit at 11:55:09  
 &ensp; * (RA, Dec) of the Sun ~ (88 $\degree$, 23 $\degree$)  
 
-* UV plane fringes of the Sun
+### UV plane fringes of the Sun
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/705200f5-9c1e-447f-b417-4e7a03d21f85" alt="fringes_Sun_uv" width="60%">  
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d1436f40-1359-4f94-a537-53671862f60f" alt="fringes_Sun_uv" width="60%">
+[//]: # <img src="" alt="fringes_Sun_uv_4x4" width="60%">  
+ 
 <p><em>Sun fringes in UV plane for 3 hours and 1024 frequency channels from 400 to 800 MHz) <br>Reference: Figure 3 of Peterson, Pen, & Wu (2004) (<a href="https://www.worldscientific.com/doi/pdf/10.1142/S0217732304014288">link</a>)</em></p>
 </div>
 
 <br/>
 
-* Imaging for 450 MHz
+### Imaging for 450 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0b758429-2628-4c77-8f50-498c72c42be5" alt="skymap_Sun_450MHz_4m" width="49%">
@@ -34,7 +35,7 @@ Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 
 <br/>
 <br/>
 
-* Imaging for 610 MHz
+### Imaging for 610 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/70664f7b-b97b-4bc4-8bc3-5d0ef2832c64" alt="skymap_Sun_610MHz_4m" width="49%">
@@ -42,6 +43,21 @@ Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 
 <em>
 Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 12m (right). The image center is set to be the North Celestial Pole.
 </em>
+</div>
+
+<br/>
+
+
+### Sky image for all frequency channels
+
+* Preliminary result  
+* Applying the gain correction factors is ongoing.  
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3e4e65f9-8b47-40a5-8763-730013c1c8e9" alt="skymap_Sun_allfreq_4m" width="49%">
+<!---
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/25921d69-702d-44a9-8b59-c22c9fb12aad" alt="skymap_Sun_allfreq_12m" width="49%">  -->
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e54f7874-fb47-4134-8a17-8d577692d625" alt="skymap_Sun_allfreq_12m" width="49%">
 </div>
 
 <br/>
@@ -58,7 +74,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 <br/>
 
-* Imaging for 450 MHz
+### Imaging for 450 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c75be214-0e8c-4843-a19f-1d72b24f9b9d" alt="skymap_CygA_450MHz_4m" width="49%">
