@@ -15,7 +15,7 @@
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/705200f5-9c1e-447f-b417-4e7a03d21f85" alt="fringes_Sun_uv" width="60%">  
-<p><em>Sun fringes in UV plane<br>Reference: Figure 3 of Peterson, Pen, & Wu (2004) (<a href="https://www.worldscientific.com/doi/pdf/10.1142/S0217732304014288">link</a>)</em></p>
+<p><em>Sun fringes in UV plane for 3 hours and 1024 frequency channels from 400 to 800 MHz) <br>Reference: Figure 3 of Peterson, Pen, & Wu (2004) (<a href="https://www.worldscientific.com/doi/pdf/10.1142/S0217732304014288">link</a>)</em></p>
 </div>
 
 <br/>
