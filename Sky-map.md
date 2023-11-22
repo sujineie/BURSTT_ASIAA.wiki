@@ -1,11 +1,70 @@
 # Contents
-1. [Sun imaging](#Dual-inputs-Single-frequency)
-2. [Cyg A imaging](#Two-bladeRF-Single-frequency)
+1. [Sun imaging](#Sun-on-2023-June-20)
+2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
+3. Wide-band imaging -- ongoing
 
 ***
 
-# Sun on 2023 June 20
+## Sun on 2023 June 20
 
-Observation: June 20th, 2023, from 9 am to 12 pm (3 hours)
+&ensp; * Observation: June 20th, 2023, from 9 am to 12 pm (3 hours)  
+&ensp; * Sun transit at 11:55:09  
+&ensp; * (RA, Dec) of the Sun ~ (88 $\degree$, 23 $\degree$)  
 
-![skymap_Sun_450MHz_4m (1)](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/15b86e56-c3dc-41cf-b6a7-2b0b3287f7e0)
+* UV plane fringes of the Sun
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/705200f5-9c1e-447f-b417-4e7a03d21f85" alt="fringes_Sun_uv" width="60%">  
+<p><em>Sun fringes in UV plane<br>Reference: Figure 3 of Peterson, Pen, & Wu (2004) (<a href="https://www.worldscientific.com/doi/pdf/10.1142/S0217732304014288">link</a>)</em></p>
+</div>
+
+<br/>
+
+* Imaging for 450 MHz
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0b758429-2628-4c77-8f50-498c72c42be5" alt="skymap_Sun_450MHz_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/837c3346-f1ec-4de8-9512-71da3e155654" alt="skymap_Sun_450MHz_12m" width="49%">
+
+<p align="left"><em>
+Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 12m (right). The image center is set to be the North Celestial Pole. The grid size in (l, m) space corresponds to ~ 8.5 arcmin.
+</em></p>
+</div>
+
+<br/>
+<br/>
+
+* Imaging for 610 MHz
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/70664f7b-b97b-4bc4-8bc3-5d0ef2832c64" alt="skymap_Sun_610MHz_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/ad311f84-846f-4a5f-9ba2-ce91bcc8134e" alt="skymap_Sun_610MHz_12m" width="49%">
+<em>
+Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 12m (right). The image center is set to be the North Celestial Pole.
+</em>
+</div>
+
+<br/>
+
+[Back to top](#Content)
+
+***
+
+## Cyg A on 2023 June 26
+
+&ensp; * Observation: June 26th, 2023, from 1 am to 4 pm Taiwan Time (3 hours)  
+&ensp; * Cyg A transit at 01:39:33  
+&ensp; * (RA, Dec) of the Cyg A = (300 $\degree$, 41 $\degree$)  
+
+<br/>
+
+* Imaging for 450 MHz
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c75be214-0e8c-4843-a19f-1d72b24f9b9d" alt="skymap_CygA_450MHz_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5127c99e-71d0-4c25-88a5-8cbf74caa9f8" alt="skymap_CygA_450MHz_12m" width="49%">
+</div>
+
+<br/>
+
+[Back to top](#Content)
