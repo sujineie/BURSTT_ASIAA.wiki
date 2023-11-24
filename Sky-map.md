@@ -6,13 +6,15 @@
 
 ***
 
-## Sun on 2023 June 20
+# Sun on 2023 June 20
 
 &ensp; * Observation: June 20th, 2023, from 9 am to 12 pm (3 hours)  
 &ensp; * Sun transit at 11:55:09  
 &ensp; * (RA, Dec) of the Sun ~ (88 $\degree$, 23 $\degree$)  
+&ensp; * Visibility recording for 4 antennas (IDs: 2, 6, 10, 14)     
 
-### UV plane fringes of the Sun
+
+## UV plane fringes of the Sun
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d1436f40-1359-4f94-a537-53671862f60f" alt="fringes_Sun_uv" width="60%">
@@ -22,6 +24,8 @@
 </div>
 
 <br/>
+
+## Sun image at a single frequency channel  
 
 ### Sun image for 450 MHz
 
@@ -63,10 +67,11 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 ***
 
-### Sun image for all frequency channels
+## Sun image for all frequency channels
 
 <br/>
-1. UV plane fringes for all frequency channels at different baselines.
+
+1. UV plane fringes for all frequency channels at different baselines.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/fd015876-fb85-444b-99c9-8ce2c4217c15" alt="fringes_Sun_uv_6baselines_sep" width="100%">
@@ -81,7 +86,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 <br/>
 
-2. after simply adding all frequency channels
+2. after simply adding all frequency channels  
 
 The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Sun-image-for-450-MHz)), bandpass calibration is required.  
 
@@ -94,19 +99,20 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-3. Visibilities divided by the squared root of auto-correlations.
+3. Visibilities divided by the squared root of auto-correlations.  
 
-* For a single baseline (4-m, antenna IDs 10-14)  
+* For a single baseline (4-m, antenna IDs 10-14)   
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/37415ca0-dc08-4e12-a0fa-19a6a168f92d" alt="fringes_Sun_uv_4m_autocorr" height="330px">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" height="330px">
 </div>
 
 
-* for all baselines
+* for all baselines  
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%">
 <img src="" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
+<p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
 <br/>
@@ -116,6 +122,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <div align="center">
 <img src="" alt="fringes_Sun_uvcal_autocorr_allbl" width="49%">
 <img src="" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
+<p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
 
@@ -131,6 +138,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 &ensp; * Observation: June 26th, 2023, from 1 am to 4 pm Taiwan Time (3 hours)  
 &ensp; * Cyg A transit at 01:39:33  
 &ensp; * (RA, Dec) of the Cyg A = (300 $\degree$, 41 $\degree$)  
+&ensp; * Visibility recording for 4 antennas (IDs: 2, 6, 10, 14)   
 
 <br/>
 
