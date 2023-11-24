@@ -153,8 +153,6 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 -->
 
 
-* for all baselines  
-
 <br/>
 
 [Back to top](#Contents)
