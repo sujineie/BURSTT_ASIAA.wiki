@@ -81,7 +81,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 2. after simply adding all frequency channels
 
-The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Sky-image-for-all-frequency-channels)), bandpass calibration is required.  
+The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Imaging-for-450-MHz)), bandpass calibration is required.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3e4e65f9-8b47-40a5-8763-730013c1c8e9" alt="skymap_Sun_allfreq_4m" width="49%">
@@ -108,7 +108,9 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-* Solving the complex gain for each baseline are ongoing.
+4. Simple gain correction: dividing by $\lambda^2$
+
+
 
 <br/>
 
