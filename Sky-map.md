@@ -2,9 +2,9 @@
 1. [Sun imaging](#Sun-on-2023-June-20)  
 &ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
 &ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
-2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
-&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)  
-&ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels) 
+2. [Cyg A imaging](#Cyg-A-on-2023-June-26)  
+&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)   
+&ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels)   
 
 ***
 
