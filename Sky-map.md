@@ -34,7 +34,7 @@ Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 
 </em></p>
 </div>
 
-</br>
+<br/>
 
 With the UV grid of (-200, 200, 2000), the max($l$) are max($m$) are 2.5. 
 To see more of the dirty beam structure, the plots below are presented up to the max($l$) = 2.5, max($m$) = 2.5.
@@ -60,6 +60,8 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 <br/>
 
 [Back to top](#Contents)
+
+***
 
 ### Sun image for all frequency channels
 
@@ -103,7 +105,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 * for all baselines
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" width="49%">
+<img src="" alt="fringes_Sun_uv_autocorr_allbl" width="49%">
+<img src="" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
 </div>
 
 <br/>
@@ -111,8 +114,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 4. Simple gain correction: dividing by $\lambda^2$
 
 <div align="center">
-<img src="" alt="" width="49%">
-<img src="" alt="" width="49%">
+<img src="" alt="fringes_Sun_uvcal_autocorr_allbl" width="49%">
+<img src="" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
 </div>
 
 
