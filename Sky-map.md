@@ -36,7 +36,8 @@ Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 
 
 </br>
 
-To see more of the dirty beam structure, the plots below are presenting up to the max($l$) = 2.5, max($m) = 2.5.
+With the UV grid of (-200, 200, 2000), the max($l$) are max($m$) are 2.5. 
+To see more of the dirty beam structure, the plots below are presented up to the max($l$) = 2.5, max($m$) = 2.5.
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/664984d3-e032-4582-b416-e10b4dfc6b89" alt="skymap_Sun_450MHz_4m_wide" width="49%">
