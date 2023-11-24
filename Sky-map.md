@@ -110,7 +110,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 * for all baselines  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%">
+<!---<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%"> -->  
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/15bd92b9-ae97-4633-b554-be908a7176fe" alt="amp_Sun_uv_autocorr_allbl" width="49%">
 <img src="" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
@@ -120,7 +121,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 4. Simple gain correction: dividing by $\lambda^2$
 
 <div align="center">
-<img src="" alt="fringes_Sun_uvcal_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3ff6017f-4c0a-4883-a754-f79a9ac16f49" alt="amp_Sun_uvcal_autocorr_allbl" width="49%">
 <img src="" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
