@@ -1,7 +1,7 @@
 # Contents
 1. [Sun imaging](#Sun-on-2023-June-20)  
-&ensp; 1.1 [Single frequency, single baseline](#Imaging-for-450-MHz)  
-&ensp; 1.2 [All frequency channels](#Sky-image-for-all-frequency-channels)  
+&ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
+&ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
 
 ***
@@ -23,7 +23,7 @@
 
 <br/>
 
-### Imaging for 450 MHz
+### Sun image for 450 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0b758429-2628-4c77-8f50-498c72c42be5" alt="skymap_Sun_450MHz_4m" width="49%">
@@ -47,7 +47,7 @@ To see more of the dirty beam structure, the plots below are presented up to the
 <br/>
 <br/>
 
-### Imaging for 610 MHz
+### Sun image for 610 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/70664f7b-b97b-4bc4-8bc3-5d0ef2832c64" alt="skymap_Sun_610MHz_4m" width="49%">
@@ -61,7 +61,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 [Back to top](#Content)
 
-### Sky image for all frequency channels
+### Sun image for all frequency channels
 
 <br/>
 1. UV plane fringes for all frequency channels at different baselines.
@@ -74,14 +74,14 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/41055dfc-a696-4bb1-9e95-439e7bf0116e" alt="fringes_Sun_uv_6baselines_v2" width="49%">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b3e862e9-d6ce-4c3c-ab00-7eb7f2f87ce5" alt="fringes_Sun_uv_6baselines_zoomin" width="49%">
-<p><em>UV image for all baselines. The UV images for 6 baselines in upper image are added.</em></p>
+<p><em>UV image for all baselines. The UV images for 6 baselines in the upper image are added.</em></p>
 </div>
 
 <br/>
 
 2. after simply adding all frequency channels
 
-The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Imaging-for-450-MHz)), bandpass calibration is required.  
+The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Sun-image-for-450-MHz)), bandpass calibration is required.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3e4e65f9-8b47-40a5-8763-730013c1c8e9" alt="skymap_Sun_allfreq_4m" width="49%">
@@ -92,12 +92,12 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-3. As a simple test, the visibility was divided by the squared root of auto-correlations.
+3. Visibilities divided by the squared root of auto-correlations.
 
 * For a single baseline (4-m, antenna IDs 10-14)  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/240652e4-5115-4516-9fb2-2a9ddfcdb9b1" alt="fringes_Sun_uv_4m_autocorr" width="49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/240652e4-5115-4516-9fb2-2a9ddfcdb9b1" alt="fringes_Sun_uv_4m_autocorr" height="200px">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" height="200px">
 </div>
 
 
@@ -109,6 +109,11 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <br/>
 
 4. Simple gain correction: dividing by $\lambda^2$
+
+<div align="center">
+<img src="" alt="" width="49%">
+<img src="" alt="" width="49%">
+</div>
 
 
 
