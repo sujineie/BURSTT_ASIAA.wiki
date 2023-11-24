@@ -105,7 +105,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 * for all baselines
 <div align="center">
-<img src="" alt="fringes_Sun_uv_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%">
 <img src="" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
 </div>
 
