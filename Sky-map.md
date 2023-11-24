@@ -59,7 +59,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 <br/>
 
-[Back to top](#Content)
+[Back to top](#Contents)
 
 ### Sun image for all frequency channels
 
@@ -96,8 +96,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 * For a single baseline (4-m, antenna IDs 10-14)  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/240652e4-5115-4516-9fb2-2a9ddfcdb9b1" alt="fringes_Sun_uv_4m_autocorr" height="200px">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" height="200px">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/37415ca0-dc08-4e12-a0fa-19a6a168f92d" alt="fringes_Sun_uv_4m_autocorr" height="330px">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" height="330px">
 </div>
 
 
@@ -140,4 +140,4 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-[Back to top](#Content)
+[Back to top](#Contents)
