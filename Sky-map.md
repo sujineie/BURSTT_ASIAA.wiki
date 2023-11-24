@@ -127,6 +127,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 </div>
 
 
+![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
 
 <br/>
 
