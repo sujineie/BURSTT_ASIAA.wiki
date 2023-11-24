@@ -111,9 +111,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 * for all baselines  
 <div align="center">
 <!---<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%"> -->  
-
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d33fb1a3-1268-4aa8-9379-a7e43c295568" alt="amp_Sun_uv_autocorr_allbl" width="49%">
-<img src="" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/114987e0-f95f-43c6-b2ae-3b5f415db80a" alt="amp_Sun_uv_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/62324e25-6bbf-453b-8a56-41307ccbee4d" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%">
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
@@ -121,9 +120,10 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 4. Simple gain correction: dividing by $\lambda^2$
 
+
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/519311ea-d534-4e4d-87b2-0da01aa0a16b" alt="amp_Sun_uvcal_autocorr_allbl" width="49%">
-<img src="" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/61b436a0-6323-4b62-8da2-a0f4b520b0d0" alt="amp_Sun_uvcal_autocorr_allbl" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0ee6ce0b-a9eb-4b51-9aa6-093fc09d9bfd" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
