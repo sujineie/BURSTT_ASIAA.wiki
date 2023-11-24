@@ -132,15 +132,15 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 4. Simple gain correction: dividing by $\lambda^2$
 
 <!---
-<div align="center">
+<div align="center">  
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/61b436a0-6323-4b62-8da2-a0f4b520b0d0" alt="amp_Sun_uvcal_autocorr_allbl" width="49%">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0ee6ce0b-a9eb-4b51-9aa6-093fc09d9bfd" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%">
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 -->
 
-<div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c29a5aeb-49c4-4774-80fa-904557954f1a" alt="amp_Sun_uvcal_autocorr_allbl" width=49%>
+<div align="center">  
+<img src="" alt="amp_Sun_uvcal_autocorr_allbl" width=49%> 
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0209bb3b-1c96-41b9-a824-792638dbc928" alt="skymap_Sun_allfreq_allbl_autocorr_lamb" width=49%>
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
