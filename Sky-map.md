@@ -3,6 +3,8 @@
 &ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
 &ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
+&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)  
+&ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels) 
 
 ***
 
@@ -168,7 +170,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-### Imaging for 450 MHz
+### Cyg A image for 450 MHz
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c75be214-0e8c-4843-a19f-1d72b24f9b9d" alt="skymap_CygA_450MHz_4m" width="49%">
@@ -176,5 +178,9 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 </div>
 
 <br/>
+
+## Cyg A image for all frequency channels
+
+
 
 [Back to top](#Contents)
