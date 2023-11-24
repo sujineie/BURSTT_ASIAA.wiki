@@ -1,5 +1,7 @@
 # Contents
-1. [Sun imaging](#Sun-on-2023-June-20)
+1. [Sun imaging](#Sun-on-2023-June-20)  
+&ensp; 1.1 [Single frequency, single baseline](#Imaging-for-450-MHz)  
+&ensp; 1.2 [All frequency channels](#Sky-image-for-all-frequency-channels)  
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)
 
 ***
@@ -32,6 +34,15 @@ Sun image in (l, m) space at 450 MHz with the baseline lengths of 4m (left) and 
 </em></p>
 </div>
 
+</br>
+
+To see more of the dirty beam structure, the plots below are presenting up to the max($l$) = 2.5, max($m) = 2.5.
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/664984d3-e032-4582-b416-e10b4dfc6b89" alt="skymap_Sun_450MHz_4m_wide" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5bddb256-df21-4e43-824e-434091a8d0a6" alt="skymap_Sun_450MHz_12m_wide" width="49%">
+</div>
+
 <br/>
 <br/>
 
@@ -47,11 +58,23 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 <br/>
 
+[Back to top](#Content)
 
 ### Sky image for all frequency channels
 
-* Preliminary result  
-* Applying the gain correction factors is ongoing.  
+* Preliminary result 
+
+<br/>
+* UV plane fringes for all frequency channels at different baselines.
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/fd015876-fb85-444b-99c9-8ce2c4217c15" alt="fringes_Sun_uv_6baselines_sep" width="100%">
+<p><em></em></p>
+</div>
+
+* after simply adding all frequency channels
+
+Low-frequency components are dominated (see upper images). Bandpass calibration is necessary.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3e4e65f9-8b47-40a5-8763-730013c1c8e9" alt="skymap_Sun_allfreq_4m" width="49%">
@@ -59,6 +82,17 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/25921d69-702d-44a9-8b59-c22c9fb12aad" alt="skymap_Sun_allfreq_12m" width="49%">  -->
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e54f7874-fb47-4134-8a17-8d577692d625" alt="skymap_Sun_allfreq_12m" width="49%">
 </div>
+
+<br/>
+
+* As a simple test, the visibility was divided by the squared root of auto-correlations.
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" width="49%">
+</div>
+
+<br/>
+
+* Solving the complex gain for each baseline are ongoing.
 
 <br/>
 
