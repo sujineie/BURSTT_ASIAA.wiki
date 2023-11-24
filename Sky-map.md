@@ -63,19 +63,25 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 ### Sky image for all frequency channels
 
-* Preliminary result 
-
 <br/>
-* UV plane fringes for all frequency channels at different baselines.
+1. UV plane fringes for all frequency channels at different baselines.
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/fd015876-fb85-444b-99c9-8ce2c4217c15" alt="fringes_Sun_uv_6baselines_sep" width="100%">
-<p><em></em></p>
+<p><em>UV image for each baseline. Antennas IDs are noted on the top of each panel.</em></p>
 </div>
 
-* after simply adding all frequency channels
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/41055dfc-a696-4bb1-9e95-439e7bf0116e" alt="fringes_Sun_uv_6baselines_v2" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b3e862e9-d6ce-4c3c-ab00-7eb7f2f87ce5" alt="fringes_Sun_uv_6baselines_zoomin" width="49%">
+<p><em>UV image for all baselines. The UV images for 6 baselines in upper image are added.</em></p>
+</div>
 
-Low-frequency components are dominated (see upper images). Bandpass calibration is necessary.  
+<br/>
+
+2. after simply adding all frequency channels
+
+The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Sky-image-for-all-frequency-channels)), bandpass calibration is required.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3e4e65f9-8b47-40a5-8763-730013c1c8e9" alt="skymap_Sun_allfreq_4m" width="49%">
@@ -86,7 +92,16 @@ Low-frequency components are dominated (see upper images). Bandpass calibration 
 
 <br/>
 
-* As a simple test, the visibility was divided by the squared root of auto-correlations.
+3. As a simple test, the visibility was divided by the squared root of auto-correlations.
+
+* For a single baseline (4-m, antenna IDs 10-14)  
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/240652e4-5115-4516-9fb2-2a9ddfcdb9b1" alt="fringes_Sun_uv_4m_autocorr" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" width="49%">
+</div>
+
+
+* for all baselines
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr" width="49%">
 </div>
@@ -97,7 +112,7 @@ Low-frequency components are dominated (see upper images). Bandpass calibration 
 
 <br/>
 
-[Back to top](#Content)
+[Back to top](#Contents)
 
 ***
 
