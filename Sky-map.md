@@ -183,7 +183,9 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
-![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5a0244b1-7006-4b76-a8a3-7ab0095d7dbd)
+
+![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/14a70285-2a59-4140-b618-b769a6872952)
+
 
 <br/>
 
@@ -203,7 +205,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
-![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5617b2d5-4efc-4e18-a459-726dfc3a3ef8)
+![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/54a086ab-a7ac-4e17-9461-e47c4594617d)
+
 
 <!---
 ![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
@@ -225,16 +228,6 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-
-## UV plane fringes of the Cyg A
-
-<div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0fdbf393-4ab5-4aa8-b32b-2d0cf601d5cc" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
-<p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
-</div>
-
-<br/>
-
 ### Cyg A image for 450 MHz
 
 <div align="center">
@@ -246,6 +239,37 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 ## Cyg A image for all frequency channels
 
+1. UV plane fringes of the Cyg A
 
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0fdbf393-4ab5-4aa8-b32b-2d0cf601d5cc" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
+<p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
+</div>
+
+<br/>
+
+2. Visibilities divided by the squared root of auto-correlations.
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8c1d6deb-80ca-49a9-9ae7-b4fe22ea18c9" alt="skymap_CygA_allfreq_allbl_autocorr" width=49%">
+</div>
+
+<br/>
+
+![skymap_CygA_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b186ed47-d13e-48fb-97f5-fff998c12655)
+
+<br/>
+
+2. Simple gain correction: dividing by $\lambda^2$
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/af6c975b-c402-4a9f-be2e-ff0e75b17ab6" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
+</div>
+
+<br/>
+
+![skymap_CygA_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9202b75c-a653-4414-bc15-33f54bb34544)
+
+<br/>
 
 [Back to top](#Contents)
