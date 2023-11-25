@@ -9,6 +9,61 @@
 
 ***
 
+# analysis
+
+```python
+
+# Load visibility data
+vis_data.shape = (n_times, n_channels, n_baselines)
+
+u_grid = np.linspace(-35, 35, 700)
+v_grid = np.linspace(-35, 35, 700)
+uv_data = np.zeros((len(u_grid), len(v_grid), nBl), dtype=np.complex128)
+
+for bl_index in range(nBl):
+    for t in range(nWin):
+        # Calculate baseline vector
+        B = calculate_baseline_vector(t*1.024, bl_meters[bl_index])
+        
+        # auto-correlation of two antennas
+        auto_a = vars()[ant_comb[bl_index][0]]
+        auto_b = vars()[ant_comb[bl_index][1]]
+        
+        for freq_index in range(nChan):
+            # Calculate U, V
+            frequency = freqs[freq_index] * 1e6
+            u = B[0] / (c / frequency)
+            v = B[1] / (c / frequency)
+
+            # Find the closest indices in the UV grid
+            u_index = np.argmin(np.abs(u_grid - u))
+            v_index = np.argmin(np.abs(v_grid - v))
+
+            # Bin visibility data onto UV grid for each frequency
+            uv_data[u_index, v_index, bl_index] += (vis_data[t, freq_index, bl_index] / np.sqrt(auto_a[t, freq_index]**2 + auto_b[t,freq_index]**2) / (c/frequency)**2)
+
+            # Find the closest indices in the UV grid for (-u, -v)
+            u_index_neg = np.argmin(np.abs(u_grid + u))
+            v_index_neg = np.argmin(np.abs(v_grid + v))
+
+            # Bin visibility data onto UV grid at (-u, -v) and take complex conjugate
+            uv_data[u_index_neg, v_index_neg, bl_index] += (np.conj(vis_data[t, freq_index, bl_index]) / np.sqrt(auto_a[t, freq_index]**2 + auto_b[t,freq_index]**2) / (c/frequency)**2)
+
+
+# Fourier Transform to obtain image in (l, m) space
+tmp = np.sum(uv_data, axis=2) # V(u, v) for all baselines
+lm_data = np.fft.fftshift(np.fft.ifft2(tmp))
+
+u_min = (u_grid[1]-u_grid[0]).round(3) # 0.2
+l_max = 1/(2*u_min) # 2.5
+l_grid = np.linspace(-l_max, l_max, len(u_grid))
+m_grid = l_grid.copy()
+
+plt.pcolormesh(l_grid, m_grid, lm_data.T)
+```
+
+***
+
 # Sun on 2023 June 20
 
 &ensp; * Observation: June 20th, 2023, from 9 am to 12 pm (3 hours)  
@@ -127,7 +182,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
-![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c38b06ae-516a-4e46-93ae-df0ee0245109)
+![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5a0244b1-7006-4b76-a8a3-7ab0095d7dbd)
 
 <br/>
 
@@ -147,9 +202,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
-![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d11b2fc0-f9db-4841-a22e-ee332cea0609)
-
-
+![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5617b2d5-4efc-4e18-a459-726dfc3a3ef8)
 
 <!---
 ![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
@@ -168,6 +221,16 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 &ensp; * Cyg A transit at 01:39:33  
 &ensp; * (RA, Dec) of the Cyg A = (300 $\degree$, 41 $\degree$)  
 &ensp; * Visibility recording for 4 antennas (IDs: 2, 6, 10, 14)   
+
+<br/>
+
+
+## UV plane fringes of the Cyg A
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0fdbf393-4ab5-4aa8-b32b-2d0cf601d5cc" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
+<p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
+</div>
 
 <br/>
 
