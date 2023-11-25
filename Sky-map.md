@@ -52,7 +52,8 @@ for bl_index in range(nBl):
 
 # Fourier Transform to obtain image in (l, m) space
 tmp = np.sum(uv_data, axis=2) # V(u, v) for all baselines
-lm_data = np.fft.fftshift(np.fft.ifft2(tmp))
+#lm_data = np.fft.fftshift(np.fft.ifft2(tmp))
+lm_data = np.fft.fftshift(np.fft.ifft2(np.fft.fftshift(tmp)))
 
 u_min = (u_grid[1]-u_grid[0]).round(3) # 0.2
 l_max = 1/(2*u_min) # 2.5
