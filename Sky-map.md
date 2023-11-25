@@ -227,6 +227,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 &ensp; * (RA, Dec) of the Cyg A = (300 $\degree$, 41 $\degree$)  
 &ensp; * Visibility recording for 4 antennas (IDs: 2, 6, 10, 14)   
 
+Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 <br/>
 
 ### Cyg A image for 450 MHz
@@ -253,23 +254,33 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2d46204b-1707-4428-9cce-0dbddb47097d" alt="skymap_CygA_allfreq_allbl_autocorr" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/45f911f4-3c60-43fa-b310-8b5dd3545d28" width=49%">
+<p><em>Sky image of the Cyg A. (left) scaled to the data, (right) scaled as the Sun image</em></p>
 </div>
 
 <br/>
 
 ![skymap_CygA_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/cb9132b9-b556-437f-9e8b-f2fbe361e8e2)
+![skymap_CygA_allfreq_allbl_autocorr_wholev2](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1ad7645d-0669-490f-b633-3817a9a8fe3a)
+<center>*(lower) when scaled as the Sun image*</center>
+
 
 <br/>
 
-2. Simple gain correction: dividing by $\lambda^2$
+3. Simple gain correction: dividing by $\lambda^2$
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/98155682-2eb2-408d-b5f2-d9de0b169da8" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1046103b-9086-4ea7-ab02-9031c90a8760" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
+<p><em>Sky image of the Cyg A. (left) scaled to the data, (right) scaled as the Sun image</em></p>
 </div>
 
 <br/>
 
 ![skymap_CygA_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b191351-b2e5-4e4c-9229-5c543655f13b)
+![skymap_CygA_allfreq_allbl_autocorr_gain_whole_v2](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/acf30d0d-3724-4550-a205-3847c574ed7f)
+*(lower) when scaled as the Sun image*
+
 
 <br/>
 
