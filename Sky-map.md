@@ -179,12 +179,12 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/bcabd4ea-580b-43a3-8241-b48d634637c5" alt="amp_Sun_uv_autocorr_allbl" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d1f61043-3d65-474a-85d9-9d4c08905215" alt="skymap_Sun_allfreq_allbl_autocorr" width=49%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7d6f7a11-c3e7-4bfb-9f02-4a692d7df56a" alt="skymap_Sun_allfreq_allbl_autocorr" width=49%>
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
 
-![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/14a70285-2a59-4140-b618-b769a6872952)
+![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f6d75f10-0737-463c-84ef-9c31da4bb9f0)
 
 
 <br/>
@@ -201,11 +201,12 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <div align="center">  
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c741f0ba-cc41-4608-997e-7dfa60e1fa54" alt="amp_Sun_uvcal_autocorr_allbl" width=49%>  
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0209bb3b-1c96-41b9-a824-792638dbc928" alt="skymap_Sun_allfreq_allbl_autocorr_lamb" width=49%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7aedb045-4187-447d-8f54-e66925f218b8" alt="skymap_Sun_allfreq_allbl_autocorr_lamb" width=49%>
 <p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p>
 </div>
 
-![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/54a086ab-a7ac-4e17-9461-e47c4594617d)
+
+![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a3ec0a86-9d09-4ad4-a1de-d1d2acf5d8ba)
 
 
 <!---
@@ -242,7 +243,7 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 1. UV plane fringes of the Cyg A
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0fdbf393-4ab5-4aa8-b32b-2d0cf601d5cc" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/39c11314-68b6-442b-9afb-cd9ac875272e" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
 <p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
 </div>
 
@@ -251,24 +252,24 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 2. Visibilities divided by the squared root of auto-correlations.
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8c1d6deb-80ca-49a9-9ae7-b4fe22ea18c9" alt="skymap_CygA_allfreq_allbl_autocorr" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2d46204b-1707-4428-9cce-0dbddb47097d" alt="skymap_CygA_allfreq_allbl_autocorr" width=49%">
 </div>
 
 <br/>
 
-![skymap_CygA_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b186ed47-d13e-48fb-97f5-fff998c12655)
+![skymap_CygA_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/cb9132b9-b556-437f-9e8b-f2fbe361e8e2)
 
 <br/>
 
 2. Simple gain correction: dividing by $\lambda^2$
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/af6c975b-c402-4a9f-be2e-ff0e75b17ab6" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/98155682-2eb2-408d-b5f2-d9de0b169da8" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
 </div>
 
 <br/>
 
-![skymap_CygA_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9202b75c-a653-4414-bc15-33f54bb34544)
+![skymap_CygA_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b191351-b2e5-4e4c-9229-5c543655f13b)
 
 <br/>
 
