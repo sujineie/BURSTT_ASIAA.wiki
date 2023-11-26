@@ -2,6 +2,8 @@
 1. [Sun imaging](#Sun-on-2023-June-20)  
 &ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
 &ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
+&ensp; &ensp; 1.2.1 [Single baseline](#Sun-image-for-4-m-baseline)  
+&ensp; &ensp; 1.2.1 [All baselines](#Sun-image-for-all-baselines)  
 
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)  
 &ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)   
@@ -128,7 +130,70 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 ## Sun image for all frequency channels
 
+### Sun image for 4-m baseline
+
+1. $V(u, \ m)$
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d5b10364-fd65-47ba-ba27-835a97ea3c01" alt="Sun_step2-2 _uv_data_4m" width="80%">
+</div>
+
 <br/>
+
+* After simple gain calibration
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2a77f94f-6963-40fa-bff6-3de0e09b458e" alt="Sun_step2-2 _uv_data_gcal_4m" width="80%">
+</div>
+
+<br/>
+
+
+2. np.fft.fftshift( $V(u, \ m)$ )
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9929c2cf-0be6-4a93-8610-681509f172b5" alt="Sun_step2-3 _fftshift_uv_data_acal_4m" width="80%">
+</div>
+
+<br/>
+
+* After simple gain calibration
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/25384ddb-aa91-4527-984e-55a04e847cfa" alt="Sun_step2-3 _fftshift_uv_data_gcal_4m" width="80%">
+</div>
+
+<br/>
+
+3. $I(l, \, m)$ = np.fft.fftshift(np.fft.ifft2(np.fft.fftshift( $V(u, \ m)$ )))  
+
+* Before gain calibration
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b6680312-2ebc-4a49-8aa5-7455eaa2743e" alt="Sun_step3-2 _lm_data_acal_all_4m" width="80%">
+</div>
+
+* zoom-in  
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c38ba0ba-716e-4917-aa19-6f1dd1549a30" alt="Sun_step3-2 _lm_data_acal_all_zoom_4m" width="80%">
+</div>
+
+* After gain calibration   
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/49c86993-062c-4b58-96aa-2b15634356cf" alt="Sun_step3-2 _lm_data_gcal_all_4m" width="80%">
+</div>
+
+* zoom-in  
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2f05c8eb-5022-4acd-adad-960ad300b5f2" alt="Sun_step3-2 _lm_data_gcal_all_zoom_4m" width="80%">
+</div>
+
+<br/>
+
+
+[Back to top](#Contents)
+
+### Sun image for all baselines
 
 1. UV plane fringes for all frequency channels at different baselines.  
 
@@ -138,9 +203,12 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 </div>
 
 <div align="center">
+<!---
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/41055dfc-a696-4bb1-9e95-439e7bf0116e" alt="fringes_Sun_uv_6baselines_v2" width="49%">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b3e862e9-d6ce-4c3c-ab00-7eb7f2f87ce5" alt="fringes_Sun_uv_6baselines_zoomin" width="49%">
-<p><em>UV image for all baselines. The UV images for 6 baselines in the upper image are added.</em></p>
+-->
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9d23f96d-7612-4a48-bfd7-9dc0e531b987" alt"Sun_step2-3_fringes_uv_data_acal" width="49%">
+<p><em>UV image for all baselines. Figure after the gain calibration is presented.</em></p>
 </div>
 
 <br/>
@@ -184,7 +252,13 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 </div>
 
 
-![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f6d75f10-0737-463c-84ef-9c31da4bb9f0)
+<!---![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f6d75f10-0737-463c-84ef-9c31da4bb9f0)-->
+
+![Sun_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/090ae275-cce6-4cde-b8de-743a514cbbd1)
+
+* zoom-in
+
+![Sun_step3-2 _lm_data_acal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/321a7819-44fc-4602-aed6-7f813e01f839)
 
 
 <br/>
@@ -206,12 +280,18 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 </div>
 
 
-![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a3ec0a86-9d09-4ad4-a1de-d1d2acf5d8ba)
+<!---![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a3ec0a86-9d09-4ad4-a1de-d1d2acf5d8ba)-->
 
 
 <!---
 ![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
 -->
+
+![Sun_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/82e76a68-0e8b-42df-9440-6ad665ec913e)
+
+* zoom-in  
+
+![Sun_step3-2 _lm_data_gcal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/361d2a66-fde9-46b4-af2b-d88c6d987513)
 
 
 <br/>
