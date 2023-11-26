@@ -195,7 +195,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 ### Sun image for all baselines
 
-1. UV plane fringes for all frequency channels at different baselines.  
+#### 1. UV plane fringes for all frequency channels at different baselines.  
 
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/fd015876-fb85-444b-99c9-8ce2c4217c15" alt="fringes_Sun_uv_6baselines_sep" width="100%">
@@ -213,7 +213,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 <br/>
 
-2. after simply adding all frequency channels  
+#### 2. after simply adding all frequency channels  
 
 The sky images for 1024 frequency channels are added. Since low-frequency components are dominated (see also [upper images](#Sun-image-for-450-MHz)), bandpass calibration is required.  
 
@@ -226,16 +226,30 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-3. Visibilities divided by the squared root of auto-correlations.  
 
+#### **3. Visibilities divided by the squared root of auto-correlations**  
+
+<!---
 * For a single baseline (4-m, antenna IDs 10-14)   
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/37415ca0-dc08-4e12-a0fa-19a6a168f92d" alt="fringes_Sun_uv_4m_autocorr"  width="45%">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr"  width="53%">
 </div>
+-->
+
+##### 3.1. visibility in uv space
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a8c60d8b-e39f-40e3-8015-12960df670e9" alt="Sun_step2-2 _uv_data_acal" width=49%">
+</div>
+
+##### 3.2. FFT-shifted visibility
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a44f67fd-5eca-4061-b493-443cdff10765" alt="Sun_step2-3 _fftshift_uv_data_acal" width=49%">
+</div>
 
 
-* for all baselines  
 <!---
 <div align="center">
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%">  
@@ -254,6 +268,8 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <!---![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f6d75f10-0737-463c-84ef-9c31da4bb9f0)-->
 
+##### 3.3. sky image
+
 ![Sun_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/090ae275-cce6-4cde-b8de-743a514cbbd1)
 
 * zoom-in
@@ -263,7 +279,20 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 <br/>
 
-4. Simple gain correction: dividing by $\lambda^2$
+<br/>
+
+<br/>
+
+
+#### **4. Simple gain correction: dividing by $\lambda^2$**
+
+##### 4.1. visibility in UV space
+![Sun_step2-2 _uv_data_gcal (1)](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a9e70660-c00a-4b90-87f0-52925448a66e)
+
+##### 4.2. FFT-shifted visibility
+![Sun_step2-3 _fftshift_uv_data_gcal](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/ab60dc66-a13b-424d-928a-ddcdb50d7add)
+
+
 
 <!---
 <div align="center">  
@@ -287,7 +316,11 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 ![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
 -->
 
-![Sun_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/82e76a68-0e8b-42df-9440-6ad665ec913e)
+##### 4.3. Sky image  
+
+
+![Sun_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/ffbd3fa1-7e3e-4694-a0fc-d2262b434d7c)
+
 
 * zoom-in  
 
