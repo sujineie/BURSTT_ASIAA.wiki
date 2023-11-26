@@ -8,7 +8,7 @@
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)  
 &ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)    
 &ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels)  
-&ensp; &ensp; 2.2.1 [Single baseline](#Cyg-A-image-for-4-m-baseline) - not yet    
+&ensp; &ensp; 2.2.1 [Single baseline](#Cyg-A-image-for-4-m-baseline)     
 &ensp; &ensp; 2.2.1 [All baselines](#Cyg-A-image-for-all-baselines)     
 
 ***
@@ -332,9 +332,44 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 
 <br/>
 
+### Cyg A image for 610 MHz
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5f4977f7-b794-45e1-ae53-ea2067f676ad" alt="skymap_CygA_610MHz_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5098c965-6a3c-4012-a156-bd3f40707679" alt="skymap_CygA_610MHz_12m" width="49%">
+</div>
+
+<br/>
+
 ## Cyg A image for all frequency channels
 
-### Cyg-A image for 4-m baseline (not yet)
+### Cyg-A image for 4-m baseline
+
+#### 1. visibility vs FFT-shifted visibility
+
+* After gain calibation
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a1f3bcc3-d9ff-49bd-b035-6dd7ac4002c8" alt="CygA_step2-2 _uv_data_gcal_4m" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0254b9c9-1397-4ab7-bc14-a79b63d2a1e9" alt="ygA_step2-3 _fftshift_uv_data_gcal_4m" width=49%">
+<p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
+</div>
+
+#### 2. sky image
+
+* raw visibility  
+
+![CygA_step3-2 _lm_data_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/eadc6ee1-bf1a-4e93-bdd8-7edd1c90a318)
+
+
+* after divided by sqrt(auto-corr)  
+
+![CygA_step3-2 _lm_data_acal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7f7bcc91-3164-44ec-8a4f-06a1c8259059)
+
+
+* after gain calibration  
+
+![CygA_step3-2 _lm_data_gcal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/af2b281e-adfb-4f20-b94e-db4acc3a94c3)
 
 
 ### Cyg-A-image-for-all-baselines
@@ -382,7 +417,7 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 
 <br/>
 
-####4. Simple gain correction: dividing by $\lambda^2$
+#### 4. Simple gain correction: dividing by $\lambda^2$
 
 ##### 4.1. visibility vs FFT-shifted visibility  
 
