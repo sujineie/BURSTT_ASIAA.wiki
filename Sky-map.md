@@ -114,7 +114,7 @@ To see more of the dirty beam structure, the plots below are presented up to the
 <br/>
 
 * baseline = 4m  
-![skymap_Sun_450MHz_4m_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/cd5fc08a-2963-4c2f-93b3-6798e4610754)
+![skymap_Sun_450MHz_4m_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e5e6f9cc-6ad0-48e1-a0e0-1af3c68986a4)
 
 
 <br/>
@@ -132,7 +132,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 <br/>
 
 * baseline = 4m  
-![skymap_Sun_610MHz_4m_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5231e4c7-c5fa-483a-be28-d75f00d504b5)
+![skymap_Sun_610MHz_4m_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1a8175f1-676f-42ac-a148-caf83630e429)
 
 
 [Back to top](#Contents)
