@@ -6,8 +6,10 @@
 &ensp; &ensp; 1.2.1 [All baselines](#Sun-image-for-all-baselines)  
 
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)  
-&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)   
-&ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels)   
+&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)    
+&ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels)  
+&ensp; &ensp; 2.2.1 [Single baseline](#Cyg-A-image-for-4-m-baseline) - not yet    
+&ensp; &ensp; 2.2.1 [All baselines](#Cyg-A-image-for-all-baselines)     
 
 ***
 
@@ -324,53 +326,78 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 ### Cyg A image for 450 MHz
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c75be214-0e8c-4843-a19f-1d72b24f9b9d" alt="skymap_CygA_450MHz_4m" width="49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5127c99e-71d0-4c25-88a5-8cbf74caa9f8" alt="skymap_CygA_450MHz_12m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6f21599b-424a-4a73-8300-c2dd288f2d9d" alt="skymap_CygA_450MHz_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0ea409ec-4394-40aa-b9eb-a92621dbcc7f" alt="skymap_CygA_450MHz_12m" width="49%">
 </div>
 
 <br/>
 
 ## Cyg A image for all frequency channels
 
-1. UV plane fringes of the Cyg A
+### Cyg-A image for 4-m baseline (not yet)
+
+
+### Cyg-A-image-for-all-baselines
+
+#### 1. UV plane fringes of the Cyg A
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/39c11314-68b6-442b-9afb-cd9ac875272e" alt="fringes_CygA_uvcal_autocorr_allbl" width=50%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6a85fd8d-4bbe-4ccb-b43b-4d99a8b16d7c" alt="CygA_step2-3 _fringes_uv_data" width=50%>
 <p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
 </div>
 
 <br/>
 
-2. Visibilities divided by the squared root of auto-correlations.
+#### 2. Raw visibility
+
+##### 2.1. visibility vs FFT-shifted visibility  
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2d46204b-1707-4428-9cce-0dbddb47097d" alt="skymap_CygA_allfreq_allbl_autocorr" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/45f911f4-3c60-43fa-b310-8b5dd3545d28" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/29195f44-3809-4958-801a-e42d4fead426" alt="CygA_step2-2 _uv_data" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e672512a-15aa-4497-9151-57505651e30d" alt="CygA_step2-3 _fftshift_uv_data" width=49%">
+<p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
+</div>
+
+##### 2.2. Sky map
+![CygA_step3-2 _lm_data_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/4e7d9248-a6e1-4def-86a1-15cd2faa015f)
+
+
+
+#### 3. Visibilities divided by the squared root of auto-correlations
+
+##### 3.1. visibility vs FFT-shifted visibility  
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/67f4ca29-4dc6-4876-a7c5-0b81d089f146" alt="CygA_step2-2 _uv_data_acal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d4ed3f6b-2a68-4c7e-a395-bf07792c514b" alt="CygA_step2-3 _fftshift_uv_data_acal" width=49%">
+<p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
+</div>
+
+<br/>
+
+##### 3.2. sky image
+
+![CygA_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/880b2354-73f1-4868-9fde-2dab2e18c964)
+
+
+<br/>
+
+####4. Simple gain correction: dividing by $\lambda^2$
+
+##### 4.1. visibility vs FFT-shifted visibility  
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c338669d-351d-4aeb-9029-a3b03452aba2" alt="CygA_step2-2 _uv_data_gcal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a1b393f7-e5d0-4c83-8b53-d263b2f0c847" alt="CygA_step2-3 _fftshift_uv_data_gcal" width=49%">
 <p><em>Sky image of the Cyg A. (left) scaled to the data, (right) scaled as the Sun image</em></p>
 </div>
 
 <br/>
 
-![skymap_CygA_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/cb9132b9-b556-437f-9e8b-f2fbe361e8e2)
-![skymap_CygA_allfreq_allbl_autocorr_wholev2](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1ad7645d-0669-490f-b633-3817a9a8fe3a)
-<center>*(lower) when scaled as the Sun image*</center>
+##### 4.2. sky image
 
+![CygA_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/29829b50-0d04-470b-a961-47dffc0de84a)
 
-<br/>
-
-3. Simple gain correction: dividing by $\lambda^2$
-
-<div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/98155682-2eb2-408d-b5f2-d9de0b169da8" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1046103b-9086-4ea7-ab02-9031c90a8760" alt="skymap_CygA_allfreq_allbl_autocorr_lamb" width=49%">
-<p><em>Sky image of the Cyg A. (left) scaled to the data, (right) scaled as the Sun image</em></p>
-</div>
-
-<br/>
-
-![skymap_CygA_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b191351-b2e5-4e4c-9229-5c543655f13b)
-![skymap_CygA_allfreq_allbl_autocorr_gain_whole_v2](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/acf30d0d-3724-4550-a205-3847c574ed7f)
-*(lower) when scaled as the Sun image*
 
 
 <br/>
