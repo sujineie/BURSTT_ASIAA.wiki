@@ -318,6 +318,11 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 ![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
 -->
 
+<details> <summary> Verify V(u,v) by adding the conjugate parts each other </summary>  
+
+![Sun_step2-4 _uv_data_gcal_sum](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/de9dccf5-eee2-4227-9fb0-d2f80db52dec)
+</details>
+
 ##### 4.2. Sky image  
 
 
