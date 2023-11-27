@@ -149,6 +149,17 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d5b10364-fd65-47ba-ba27-835a97ea3c01" alt="Sun_step2-2 _uv_data_4m" width="50%">
 </div>
 
+
+<details> <summary> check uv coverage </summary>
+
+- To check the completeness of the UV coverage
+
+<div align="center">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d411e5ab-c8d7-492e-b456-c1d263ad832f" alt="checkuv_Sun_uvcoverage_4m" width="49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1490b18d-6d6e-479b-b3ae-7656fad78c56" alt="checkuv_Sun_uvdistance_4m" width="49%">
+</div>
+</details>
+
 <br/>
 
 * After simple gain calibration
@@ -203,6 +214,8 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 
 
 [Back to top](#Contents)
+
+***
 
 ### Sun image for all baselines
 
