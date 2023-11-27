@@ -1,4 +1,9 @@
 # Contents
+
+** Most pictures are on this <a href="https://docs.google.com/presentation/d/1CXAbu8HUwrMbpLo3BR3PBQlhlGKvHnbbfiEiP0tdsuM/edit?usp=sharing">Google slides</a>  
+Available for IAA accounts
+
+
 1. [Sun imaging](#Sun-on-2023-June-20)  
 &ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
 &ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
