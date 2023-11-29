@@ -5,13 +5,13 @@ Available for IAA accounts
 
 
 1. [Sun imaging](#Sun-on-2023-June-20)  
-&ensp; 1.1 [Single frequency, single baseline](#Sun-image-for-450-MHz)  
+&ensp; 1.1 [Single frequency, single baseline](#Sun-image-at-a-single-frequency-channel)  
 &ensp; 1.2 [All frequency channels](#Sun-image-for-all-frequency-channels)  
 &ensp; &ensp; 1.2.1 [Single baseline](#Sun-image-for-4-m-baseline)  
 &ensp; &ensp; 1.2.1 [All baselines](#Sun-image-for-all-baselines)  
 
 2. [Cyg A imaging](#Cyg-A-on-2023-June-26)  
-&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-for-450-MHz)    
+&ensp; 2.1 [Single frequency, single baseline](#Cyg-A-image-at-a-single-frequency-channel)    
 &ensp; 2.2 [All frequency channels](#Cyg-A-image-for-all-frequency-channels)  
 &ensp; &ensp; 2.2.1 [Single baseline](#Cyg-A-image-for-4-m-baseline)     
 &ensp; &ensp; 2.2.1 [All baselines](#Cyg-A-image-for-all-baselines)     
@@ -25,8 +25,8 @@ Available for IAA accounts
 # Load visibility data
 vis_data.shape = (n_times, n_channels, n_baselines)
 
-u_grid = np.linspace(-35, 35, 700)
-v_grid = np.linspace(-35, 35, 700)
+u_grid = np.linspace(-35, 35, 701)
+v_grid = np.linspace(-35, 35, 701)
 uv_data = np.zeros((len(u_grid), len(v_grid), nBl), dtype=np.complex128)
 
 for bl_index in range(nBl):
@@ -61,15 +61,14 @@ for bl_index in range(nBl):
 
 # Fourier Transform to obtain image in (l, m) space
 tmp = np.sum(uv_data, axis=2) # V(u, v) for all baselines
-#lm_data = np.fft.fftshift(np.fft.ifft2(tmp))
-lm_data = np.fft.fftshift(np.fft.ifft2(np.fft.fftshift(tmp)))
+lm_data = np.fft.fftshift(np.fft.ifft2(np.fft.ifftshift(tmp)))
 
 u_min = (u_grid[1]-u_grid[0]).round(3) # 0.2
 l_max = 1/(2*u_min) # 2.5
 l_grid = np.linspace(-l_max, l_max, len(u_grid))
 m_grid = l_grid.copy()
 
-plt.pcolormesh(l_grid, m_grid, lm_data.T)
+plt.pcolormesh(l_grid, m_grid, lm_data.T, shading='nearest')
 ```
 
 ***
@@ -85,7 +84,8 @@ plt.pcolormesh(l_grid, m_grid, lm_data.T)
 ## UV plane fringes of the Sun
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d1436f40-1359-4f94-a537-53671862f60f" alt="fringes_Sun_uv" width="60%">
+
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c23b34d2-b66e-4319-8e0a-a0be0e7e0c88" alt="Sun_step2-2_fringes_uv_data" width="60%">
 <!---<img src="" alt="fringes_Sun_uv_4x4" width="60%">  -->
  
 <p><em>Sun fringes in UV plane for 3 hours and 1024 frequency channels from 400 to 800 MHz) <br>Reference: Figure 3 of Peterson, Pen, & Wu (2004) (<a href="https://www.worldscientific.com/doi/pdf/10.1142/S0217732304014288">link</a>)</em></p>
@@ -94,6 +94,8 @@ plt.pcolormesh(l_grid, m_grid, lm_data.T)
 <br/>
 
 ## Sun image at a single frequency channel  
+
+<details> <summary> click to see details </summary> 
 
 ### Sun image for 450 MHz
 
@@ -139,6 +141,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 * baseline = 4m  
 ![skymap_Sun_610MHz_4m_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1a8175f1-676f-42ac-a148-caf83630e429)
 
+</details> 
 
 [Back to top](#Contents)
 
@@ -149,28 +152,16 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 ### Sun image for 4-m baseline
 
 1. $V(u, \ m)$
-
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d5b10364-fd65-47ba-ba27-835a97ea3c01" alt="Sun_step2-2 _uv_data_4m" width="50%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/18c8fda4-7698-4a20-a67f-1ed6bb44d457" alt="Sun_step2-2 _uv_data_4m" width="50%">
 </div>
-
-
-<details> <summary> check uv coverage </summary>
-
-- To check the completeness of the UV coverage
-
-<div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d411e5ab-c8d7-492e-b456-c1d263ad832f" alt="checkuv_Sun_uvcoverage_4m" width="49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1490b18d-6d6e-479b-b3ae-7656fad78c56" alt="checkuv_Sun_uvdistance_4m" width="49%">
-</div>
-</details>
 
 <br/>
 
 * After simple gain calibration
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2a77f94f-6963-40fa-bff6-3de0e09b458e" alt="Sun_step2-2 _uv_data_gcal_4m" width="50%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6846f266-4c86-4c86-85f2-8525bbdce493" alt="Sun_step2-3 _uv_data_gcal_4m"  width="50%">
 </div>
 
 <br/>
@@ -179,7 +170,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 2. np.fft.fftshift( $V(u, \ m)$ )
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9929c2cf-0be6-4a93-8610-681509f172b5" alt="Sun_step2-3 _fftshift_uv_data_acal_4m" width="50%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8fbf2503-e595-4f9a-b00a-0b15ed6dd514" alt="Sun_step2-3 _fftshift_uv_data_4m" width="50%">
 </div>
 
 <br/>
@@ -187,7 +178,7 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 * After simple gain calibration
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/25384ddb-aa91-4527-984e-55a04e847cfa" alt="Sun_step2-3 _fftshift_uv_data_gcal_4m" width="50%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9803c951-0edd-4a28-831c-7180f9edae57" alt="Sun_step2-3 _fftshift_uv_data_gcal_4m" width="50%">
 </div>
 
 <br/>
@@ -197,23 +188,27 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 * Before gain calibration
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b6680312-2ebc-4a49-8aa5-7455eaa2743e" alt="Sun_step3-2 _lm_data_acal_all_4m" width="80%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5ac621b2-ab37-4e0e-b50d-471352f95805" alt="Sun_step3-2 _lm_data_all_4m" width="80%">
 </div>
+
 
 * zoom-in  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c38ba0ba-716e-4917-aa19-6f1dd1549a30" alt="Sun_step3-2 _lm_data_acal_all_zoom_4m" width="80%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a7d08b05-7ebf-48b8-8163-b3879dc4974b" alt="Sun_step3-2 _lm_data_all_zoom_4m" width="80%">
 </div>
+
 
 * After gain calibration   
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/49c86993-062c-4b58-96aa-2b15634356cf" alt="Sun_step3-2 _lm_data_gcal_all_4m" width="80%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/cd3f9cd0-1378-4b4d-8166-3a18f0a6a8d7" alt="Sun_step3-2 _lm_data_gcal_all_4m" width="80%">
 </div>
+
 
 * zoom-in  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/2f05c8eb-5022-4acd-adad-960ad300b5f2" alt="Sun_step3-2 _lm_data_gcal_all_zoom_4m" width="80%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8406c9e2-92fd-4a4f-92d5-fdd709fa6f85" alt="Sun_step3-2 _lm_data_gcal_all_zoom_4m" width="80%">
 </div>
+
 
 <br/>
 
@@ -232,12 +227,8 @@ Sun image in (l, m) space at 610 MHz with the baseline lengths of 4m (left) and 
 </div>
 
 <div align="center">
-<!---
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/41055dfc-a696-4bb1-9e95-439e7bf0116e" alt="fringes_Sun_uv_6baselines_v2" width="49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b3e862e9-d6ce-4c3c-ab00-7eb7f2f87ce5" alt="fringes_Sun_uv_6baselines_zoomin" width="49%">
--->
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/9d23f96d-7612-4a48-bfd7-9dc0e531b987" alt"Sun_step2-3_fringes_uv_data_acal" width="49%">
-<p><em>UV image for all baselines. Figure after the gain calibration is presented.</em></p>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c23b34d2-b66e-4319-8e0a-a0be0e7e0c88" alt="Sun_step2-2_fringes_uv_data" width="49%">
+<p><em>UV image for all baselines. Same as the first figure on this page.</em></p>
 </div>
 
 <br/>
@@ -258,36 +249,22 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 #### **3. Visibilities divided by the squared root of auto-correlations**  
 
-
-<!---
-* For a single baseline (4-m, antenna IDs 10-14)   
-<div align="center"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/37415ca0-dc08-4e12-a0fa-19a6a168f92d" alt="fringes_Sun_uv_4m_autocorr"  width="45%"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0916fb09-296b-4c7a-8933-f12faca03ba4" alt="skymap_Sun_allfreq_4m_autocorr"  width="53%"></div> -->
-
 ##### 3.1. visibility vs FFT-shifted visibility
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a8c60d8b-e39f-40e3-8015-12960df670e9" alt="Sun_step2-2 _uv_data_acal" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a44f67fd-5eca-4061-b493-443cdff10765" alt="Sun_step2-3 _fftshift_uv_data_acal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/119cc3ba-58bb-49b2-8a54-80a7bc706e0d" alt="Sun_step2-3_uv_data_acal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d539ebf8-8055-4602-98e5-3f8fde4f5aaa" alt="Sun_step2-3_fftshift_uv_data_acal" width=49%">
 <p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
 </div>
 
 
-<!---<div align="center"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1b968219-fd8f-45c7-bbc0-ea6098c5ca78" alt="fringes_Sun_uv_autocorr_allbl" width="49%">  <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/114987e0-f95f-43c6-b2ae-3b5f415db80a" alt="amp_Sun_uv_autocorr_allbl" width="49%"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/62324e25-6bbf-453b-8a56-41307ccbee4d" alt="skymap_Sun_allfreq_autocorr_allbl" width="49%"><p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p></div>
--->
-
-<!---<div align="center"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/bcabd4ea-580b-43a3-8241-b48d634637c5" alt="amp_Sun_uv_autocorr_allbl" width=49%"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7d6f7a11-c3e7-4bfb-9f02-4a692d7df56a" alt="skymap_Sun_allfreq_allbl_autocorr" width=49%><p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p></div>
--->
-
-
-<!---![skymap_Sun_allfreq_allbl_autocorr_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f6d75f10-0737-463c-84ef-9c31da4bb9f0)-->
-
 ##### 3.2. sky image
 
-![Sun_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/090ae275-cce6-4cde-b8de-743a514cbbd1)
+![Sun_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/1e83c2a7-8785-4f61-a240-9d5980e2d4e6)
 
 * zoom-in
 
-![Sun_step3-2 _lm_data_acal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/321a7819-44fc-4602-aed6-7f813e01f839)
+![Sun_step3-2 _lm_data_acal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/06cecde8-13e2-4e05-af1f-95a30cc5a267)
 
 
 <br/>
@@ -302,41 +279,18 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 ##### 4.1. visibility vs FFT-shifted visibility
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a9e70660-c00a-4b90-87f0-52925448a66e" alt="Sun_step2-2 _uv_data_gcal" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5ffa3627-4d43-4d59-a2a5-f8357f6dc4f0" alt="Sun_step2-3 _fftshift_uv_data_gcal" width=49%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/56cbaa00-0884-4060-8f4e-db367915544b" alt="Sun_step2-3_uv_data_gcal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/03da3ba8-7165-4d2a-96ab-ac8562f9693b" alt="Sun_step2-3_fftshift_uv_data_gcal" width=49%>
 <p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
 </div>
 
-
-<!---
-<div align="center"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/61b436a0-6323-4b62-8da2-a0f4b520b0d0" alt="amp_Sun_uvcal_autocorr_allbl" width="49%"><img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0ee6ce0b-a9eb-4b51-9aa6-093fc09d9bfd" alt="skymap_Sun_cal_allfreq_autocorr_allbl" width="49%"><p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p></div>
--->
-
-<!---
-<div align="center">  <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c741f0ba-cc41-4608-997e-7dfa60e1fa54" alt="amp_Sun_uvcal_autocorr_allbl" width=49%>  <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7aedb045-4187-447d-8f54-e66925f218b8" alt="skymap_Sun_allfreq_allbl_autocorr_lamb" width=49%><p><em>(left) Amplitude of V(u, v). Note that the visibilities are divided by the squared root of the auto-correlation and also by lambda squared. For phase, see the upper figure. (right) Sky map for the visibility shown on the left panel. </em></p></div> -->
-
-
-<!---![skymap_Sun_allfreq_allbl_autocorr_gain_whole](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a3ec0a86-9d09-4ad4-a1de-d1d2acf5d8ba)-->
-
-
-<!---
-![skymap_Sun_allfreq_allbl_uvtwice](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/3aec6378-ecbe-474d-a4c7-46d111774065)
--->
-
-<details> <summary> Verify V(u,v) by adding the conjugate parts each other </summary>  
-
-![Sun_step2-4 _uv_data_gcal_sum](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/de9dccf5-eee2-4227-9fb0-d2f80db52dec)
-</details>
-
 ##### 4.2. Sky image  
 
-
-![Sun_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/ffbd3fa1-7e3e-4694-a0fc-d2262b434d7c)
-
+![Sun_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/92915773-a2d7-4d38-8522-c99ce5496c4d)
 
 * zoom-in  
 
-![Sun_step3-2 _lm_data_gcal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/361d2a66-fde9-46b4-af2b-d88c6d987513)
+![Sun_step3-2 _lm_data_gcal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/4b56b97d-495e-41a4-9c10-709cc1f043ba)
 
 
 <br/>
@@ -344,6 +298,17 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 [Back to top](#Contents)
 
 ***
+
+
+
+
+
+
+
+
+
+
+
 
 ## Cyg A on 2023 June 26
 
@@ -354,6 +319,10 @@ The sky images for 1024 frequency channels are added. Since low-frequency compon
 
 Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 <br/>
+
+## Cyg-A image at a single frequency channel
+
+<details> <summary> click to see details </summary> 
 
 ### Cyg A image for 450 MHz
 
@@ -371,6 +340,7 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 <img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/5098c965-6a3c-4012-a156-bd3f40707679" alt="skymap_CygA_610MHz_12m" width="49%">
 </div>
 
+</details>
 <br/>
 
 ## Cyg A image for all frequency channels
@@ -379,29 +349,37 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 
 #### 1. visibility vs FFT-shifted visibility
 
-* After gain calibation
-
+* After gain calibation  
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a1f3bcc3-d9ff-49bd-b035-6dd7ac4002c8" alt="CygA_step2-2 _uv_data_gcal_4m" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/0254b9c9-1397-4ab7-bc14-a79b63d2a1e9" alt="ygA_step2-3 _fftshift_uv_data_gcal_4m" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/78d0bb0d-8e5e-4231-bd53-27c015e8da40" alt="CygA_step2-3 _uv_data_gcal_4m" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c6f839ed-756a-4e30-bf4a-8360f4af5fc7" alt="CygA_step2-3 _fftshift_uv_data_gcal_4m" width=49%">
 <p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
 </div>
+
 
 #### 2. sky image
 
 * raw visibility  
 
-![CygA_step3-2 _lm_data_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/eadc6ee1-bf1a-4e93-bdd8-7edd1c90a318)
-
+![CygA_step3-2 _lm_data_gcal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/fb333693-e892-4304-b059-80c3e1f3c808)
 
 * after divided by sqrt(auto-corr)  
 
-![CygA_step3-2 _lm_data_acal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7f7bcc91-3164-44ec-8a4f-06a1c8259059)
+![CygA_step3-2 _lm_data_acal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/7dee75b3-4eca-4f5a-af18-7d0c356b39f7)
+
+** zoom-in
+
+![CygA_step3-2 _lm_data_acal_all_zoom_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/47c998e2-ad16-427d-8bee-7b30c7e11a25)
 
 
 * after gain calibration  
 
-![CygA_step3-2 _lm_data_gcal_all_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/af2b281e-adfb-4f20-b94e-db4acc3a94c3)
+![CygA_step3-2 _lm_data_gcal_all_zoom_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e8bcb7c3-0fb0-48a3-b974-bee315b94fda)
+
+** zoom-in
+
+![CygA_step3-2 _lm_data_gcal_all_zoom_4m](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/260d2e81-1237-4fd5-923b-a1773d7a9387)
+
 
 
 ### Cyg-A-image-for-all-baselines
@@ -409,7 +387,7 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 #### 1. UV plane fringes of the Cyg A
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6a85fd8d-4bbe-4ccb-b43b-4d99a8b16d7c" alt="CygA_step2-3 _fringes_uv_data" width=50%>
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8155bed5-6512-49da-92e9-72c570060e41" alt="CygA_step2-2 _fringes_uv_data" width=50%>
 <p><em>UV image for all baselines taken on 2023 June 26th from 1 am to 4 am Taiwan Time.</em></p>
 </div>
 
@@ -420,14 +398,14 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 ##### 2.1. visibility vs FFT-shifted visibility  
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/29195f44-3809-4958-801a-e42d4fead426" alt="CygA_step2-2 _uv_data" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e672512a-15aa-4497-9151-57505651e30d" alt="CygA_step2-3 _fftshift_uv_data" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/b735904a-318f-48d4-a599-f09ca725f9ba" alt="CygA_step2-3 _uv_data" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c04a3877-b93d-48f6-b413-06cf76058908" alt="CygA_step2-3 _fftshift_uv_data" width=49%">
 <p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
 </div>
 
-##### 2.2. Sky map
-![CygA_step3-2 _lm_data_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/4e7d9248-a6e1-4def-86a1-15cd2faa015f)
+##### 2.2. Sky map  
 
+![CygA_step3-2 _lm_data_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/70bf2543-29e9-4bf2-98a2-32a85d5f7252)
 
 
 #### 3. Visibilities divided by the squared root of auto-correlations
@@ -435,8 +413,8 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 ##### 3.1. visibility vs FFT-shifted visibility  
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/67f4ca29-4dc6-4876-a7c5-0b81d089f146" alt="CygA_step2-2 _uv_data_acal" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d4ed3f6b-2a68-4c7e-a395-bf07792c514b" alt="CygA_step2-3 _fftshift_uv_data_acal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/e818b40e-3c7d-4e76-8f61-b50d918b454e" alt="CygA_step2-3 _uv_data_acal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/f287b208-6a68-4d25-8cdd-f83bff3245da" alt="CygA_step2-3 _fftshift_uv_data_acal" width=49%">
 <p><em>(left) Visibility after the gain calibration. (right) FFT-shifted visibility. </em></p>
 </div>
 
@@ -444,7 +422,11 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 
 ##### 3.2. sky image
 
-![CygA_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/880b2354-73f1-4868-9fde-2dab2e18c964)
+![CygA_step3-2 _lm_data_acal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6487591a-df03-49a0-91d5-b8cbccdb23dd)
+
+* zoom-in
+
+![CygA_step3-2 _lm_data_acal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/37467da8-970a-4058-a57c-d339faf740fd)
 
 
 <br/>
@@ -454,8 +436,8 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 ##### 4.1. visibility vs FFT-shifted visibility  
 
 <div align="center">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/c338669d-351d-4aeb-9029-a3b03452aba2" alt="CygA_step2-2 _uv_data_gcal" width=49%">
-<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/a1b393f7-e5d0-4c83-8b53-d263b2f0c847" alt="CygA_step2-3 _fftshift_uv_data_gcal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/d8c5555e-b18e-4d87-8f0c-a28803bd44b3" alt="CygA_step2-3 _uv_data_gcal" width=49%">
+<img src="https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/6a053455-b858-4c30-a55e-60533a51ceda" alt="CygA_step2-3 _fftshift_uv_data_gcal" width=49%">
 <p><em>Sky image of the Cyg A. (left) scaled to the data, (right) scaled as the Sun image</em></p>
 </div>
 
@@ -463,8 +445,11 @@ Note. At 400 MHz, Sun flux ~ 4.6e5 Jy, Cyg A flux ~ 3500 Jy
 
 ##### 4.2. sky image
 
-![CygA_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/29829b50-0d04-470b-a961-47dffc0de84a)
+![CygA_step3-2 _lm_data_gcal_all](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/be5d3eb3-5add-43df-b084-4e7bf20589bb)
 
+
+* zoom-in
+![CygA_step3-2 _lm_data_gcal_all_zoom](https://github.com/sujineie/BURSTT_ASIAA/assets/93367290/8368a887-463c-45df-96fa-092c21ebaaf1)
 
 
 <br/>
