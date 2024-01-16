@@ -1,7 +1,7 @@
 # Contents
 
-** Most pictures are on this <a href="https://docs.google.com/presentation/d/1CXAbu8HUwrMbpLo3BR3PBQlhlGKvHnbbfiEiP0tdsuM/edit?usp=sharing">Google slides</a>  
-Available for IAA accounts
+
+Recent updates: https://www.notion.so/astrosujin/8e42181dd8ee4a779bc4169a45477d32?v=4742be7ceb844bf1b1e2909fc5a3912b&pvs=25#aa8ad99433e44647af1d7788efe537e5
 
 
 1. [Sun imaging](#Sun-on-2023-June-20)  
